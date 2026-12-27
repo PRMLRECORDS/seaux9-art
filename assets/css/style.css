@@ -524,6 +524,21 @@ body {
 .ev-cta:hover { background: var(--red); transform: rotate(-2deg) scale(1.05); }
 .ev-soon { background: transparent; color: var(--ink); border: 2px dashed color-mix(in srgb, var(--ink) 45%, transparent); cursor: default; }
 .ev-soon:hover { background: transparent; transform: none; }
+.events-empty {
+  padding: 1.6rem 0.8rem;
+  border-top: 3px dotted color-mix(in srgb, var(--ink) 30%, transparent);
+  border-bottom: 3px dotted color-mix(in srgb, var(--ink) 30%, transparent);
+  font-weight: 700; font-size: 1.05rem;
+}
+.events-past { margin-top: 1.4rem; }
+.events-past summary {
+  font-family: var(--disp); font-size: 1.1rem; letter-spacing: 0.06em;
+  cursor: pointer; padding: 0.6rem 0.8rem;
+}
+.events-past summary:hover { color: var(--red); }
+.events-past .event { opacity: .72; }
+.events-past .event:first-of-type { border-top: 3px dotted color-mix(in srgb, var(--ink) 30%, transparent); }
+.events-past .event:hover { background: transparent; transform: none; }
 .cal-sync {
   max-width: 1280px; margin: 2.2rem auto 0;
   padding-left: clamp(1.2rem, 6vw, 6rem); padding-right: clamp(1.2rem, 6vw, 6rem);

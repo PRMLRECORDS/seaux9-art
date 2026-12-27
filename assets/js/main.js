@@ -76,29 +76,45 @@
         </article>`).join('');
     });
 
-    // ── events (soonest first) + NEXT UP hero banner ──
-    const events = [...data.events].sort((a, b) => a.date.localeCompare(b.date));
-    const today = new Date().toISOString().slice(0, 10);
-    const next = events.find((e) => e.date >= today) || events[0];
+    // ── events: upcoming dates get promoted; past shows stay in the archive ──
+    const now = new Date();
+    const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+    const events = [...(data.events || [])].sort((a, b) => a.date.localeCompare(b.date));
+    const upcomingEvents = events.filter((e) => e.date >= today);
+    const pastEvents = events.filter((e) => e.date < today).reverse();
+    const next = upcomingEvents[0];
     if (next) set('next-show', (el) => {
       el.innerHTML = `NEXT UP → <a href="#events">${esc(next.title)} · ${esc(next.displayDate)} · ${esc(next.city)}</a>`;
     });
-    set('events-list', (el) => {
-      el.innerHTML = events.map((e) => {
-        const [big, small] = splitDate(e.displayDate);
-        return `
-        <article class="event reveal">
+    else set('next-show', (el) => { el.hidden = true; });
+
+    const eventCard = (e, archived) => {
+      const [big, small] = splitDate(e.displayDate);
+      return `
+        <article class="event reveal${archived ? ' event-past' : ''}">
           <div class="ev-date">${esc(big)}<small>${esc(small)}</small></div>
           <div class="ev-main">
             <h3>${esc(e.title)}${e.livestream ? ' <span class="ev-live">LIVESTREAM</span>' : ''}</h3>
             <p class="ev-venue">${esc(e.venue)} · ${esc(e.city)} · ${esc(e.time)}</p>
             <p class="ev-info">${esc(e.info)}</p>
           </div>
-          ${e.link
+          ${archived ? '' : e.link
             ? `<a class="ev-cta" href="${esc(e.link)}" ${e.link.startsWith('http') ? 'target="_blank" rel="noopener"' : ''}>${esc(e.cta)} →</a>`
             : `<span class="ev-cta ev-soon">${esc(e.cta)}</span>`}
         </article>`;
-      }).join('');
+    };
+
+    set('events-list', (el) => {
+      let html = '';
+      if (upcomingEvents.length) {
+        html += upcomingEvents.map((e) => eventCard(e, false)).join('');
+      } else {
+        html += `<p class="events-empty">No upcoming shows on the books right now — new dates land here first.${pastEvents.length ? ' Past shows are archived below.' : ''}</p>`;
+      }
+      if (pastEvents.length) {
+        html += `<details class="events-past"><summary>Past shows · ${pastEvents.length}</summary>${pastEvents.map((e) => eventCard(e, true)).join('')}</details>`;
+      }
+      el.innerHTML = html;
     });
 
     // ── bio + milestones ──
