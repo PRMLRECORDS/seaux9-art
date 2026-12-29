@@ -1,7 +1,7 @@
 # SEAUX9.ART
 
-Official artist site for **SEAUX9** — Artist. Producer. Sonic Shaman.
-Static site, zero build dependencies at runtime, hosted the same way as prmlrecords.com (Render static site + custom domain `seaux9.art`).
+Official artist site for **SEAUX9 & THE DIVINE SOUND**.
+Static site, zero build dependencies at runtime, served by GitHub Pages at `seaux9.art` from `PRMLRECORDS/seaux9-art` (branch `main`). `www.seaux9.art` is a CNAME to `prmlrecords.github.io`.
 
 > Interim home while `seaux9.com` is squatted — re-purchase window opens **~Feb 2027**.
 
@@ -9,14 +9,17 @@ Static site, zero build dependencies at runtime, hosted the same way as prmlreco
 
 | Token | Value |
 |---|---|
-| Ink (bg) | `#011627` |
-| Paper | `#FDFFFC` |
-| Red | `#F71735` |
-| Aqua | `#41EAD4` |
-| Sun | `#FF9F1C` |
+| Forest (ground) | `#1E2F23` |
+| Sage | `#7A9E52` |
+| Lime (primary action) | `#9EE326` |
+| Light Green | `#C6F174` |
+| Cream (light ground / dark-bg text) | `#EDFFC2` |
+| Teal | `#00A9A5` |
 | Display font | WDXL Lubrifont TC (`assets/fonts/WDXL-Latin.woff2`, Latin subset, OFL) |
 | Hand/body font | Kalam Light/Regular/Bold (woff2, OFL) |
 | Logo | `assets/seaux9-logo.svg` — traced from `Seaux S Logo Final.png`, fills with `currentColor` so CSS can paint it any brand color |
+
+The CSS keeps semantic variable aliases (`--ink`, `--paper`, `--red`, `--aqua`, `--sun`) mapped to the six official colours so older templates change together. Text pairings have been checked against WCAG contrast; do not use Cream text on Lime/Teal/Sage or Teal/Sage on Cream.
 
 ## Folder map
 
@@ -28,14 +31,18 @@ content/site.json       ★ THE source of truth — edit this
 content/site.data.js    auto-generated from site.json (makes file:// viewing work)
 scripts/build.py        rebuild step (logo injection + data embed)
 scripts/post.py         posting CLI (see below)
+join/index.html         clear free-fan-community page; links to the live Tally signup
+band/index.html         SEAUX 9 & THE DIVINE SOUND roles + interest form (opens email app)
+forms/index.html        hub for all live forms and booking
+card/index.html         direct contact card; no marketing gate
 ```
 
 ## Money (all LIVE Stripe, created 2026-07-25)
 
-- **Store**: 11 payment links (CDs $17.99–$22.22, vinyl $100, digital $9–$22.22, shirt $36 w/ size dropdown, posters $15) — physical items collect US shipping + phone
+- **Store**: music/merch payment links (CDs $17.99–$22.22, vinyl $100, digital $9–$22.22, shirt $36 w/ size dropdown, posters $15); **new green sticker 3-pack $3.69** via `https://buy.stripe.com/5kQbJ2dTf8JE7zg6QG1ZS1s` — physical items collect US shipping + phone
 - **Donations**: custom-amount link `https://donate.stripe.com/3cIdRa3eBaRMdXEdf41ZS1k`
 - **9SQUAD Inner Circle**: $9.99/mo subscription `https://buy.stripe.com/dRm6oIeXj3pkbPwdf41ZS1l`
-- **Mailing list**: Tally `https://tally.so/r/D4EQbl` (segment fans with `?source=` params)
+- **Mailing list**: /join/ explains the free 9Squad and opens Tally `https://tally.so/r/D4EQbl`.
 
 ## Publishing content (the automation)
 
@@ -64,12 +71,15 @@ Flags: `--push` (git add/commit/push → host redeploys) · `--crosspost` (send 
 
 **Fanbase** (fanbase.app/seaux9): no public developer API as of Jul 2026 — post manually for now. Fanbase is Atlanta-built (Isaac Hayes III); a PRML→Fanbase partnership/API-access ask is the real play. Postiz's provider architecture means Fanbase can be added as a custom provider the day an API exists.
 
-## Deploy (same as prmlrecords.com)
+## Deploy (actual)
 
-1. `git init` this folder, push to GitHub.
-2. Render → New Static Site → point at repo, publish directory `/`.
-3. Add custom domain `seaux9.art` (Namecheap DNS → Render).
-4. Later: PRML streaming API on prmlrecords.com feeds the "PRML STREAM" player.
+1. The live site is the `main` branch of `PRMLRECORDS/seaux9-art`; `CNAME` is `seaux9.art`.
+2. Work on a feature branch, test at desktop and 390px, then open a PR/diff for owner review.
+3. Only after explicit approval, merge/push to `main`; GitHub Pages deploys automatically.
+4. Smoke-check the live URL after deploy. Roll back with `git revert` of the approved merge commit (never force-push).
+5. DNS for `seaux9.art` is at Namecheap registrar nameservers (`dns1/2.registrar-servers.com`), not the visible Cloudflare zone. Do not assume Cloudflare proxy/cache is active.
+
+The fan signup still uses Tally (the page explains what happens and that no paid plan starts). The band interest page collects no data on this site: it opens the visitor's email app with a prepared message to info@prmlrecords.com. The card page is a direct contact card, not a signup gate. See `04-WEBSITE-OPERATIONS/seaux9-community-growth/` for audit, consent gaps and rollback.
 
 ## Licenses
 

@@ -26,7 +26,7 @@
         return `
         <article class="release c-${esc(r.color)} reveal">
           <span class="rel-type">${esc(r.type)}</span>
-          ${r.img ? `<img class="rel-cover" src="${esc(r.img)}" alt="${esc(r.title)} cover art" loading="lazy">` : ''}
+          ${r.img ? `<img class="rel-cover" src="${esc(r.img)}" alt="${esc(r.title)} cover art" width="600" height="600" loading="lazy">` : ''}
           <h3 class="rel-title">${esc(r.title)}</h3>
           <span class="rel-year">${esc(r.year)}</span>
           <p class="rel-story">${esc(r.story)}</p>
@@ -49,7 +49,7 @@
     // ── store ──
     const productCard = (p) => `
       <article class="product reveal">
-        ${p.img ? `<img class="product-img" src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">` : ''}
+        ${p.img ? `<img class="product-img" src="${esc(p.img)}" alt="${esc(p.name)}" width="600" height="600" loading="lazy">` : ''}
         <h4 class="product-name">${esc(p.name)}</h4>
         <span class="product-format">${esc(p.format)}</span>
         ${p.note ? `<p class="product-note">${esc(p.note)}</p>` : '<p class="product-note"></p>'}
@@ -63,6 +63,17 @@
     set('store-pitch', (el) => { el.textContent = data.store.pitch; });
     set('store-music', (el) => { el.innerHTML = data.store.music.map(productCard).join(''); });
     set('store-merch', (el) => { el.innerHTML = data.store.merch.map(productCard).join(''); });
+
+    // Sticker spotlight uses the same product record as the store — never a second price.
+    const sticker = data.store.merch.find((p) => p.id === 'stickers');
+    if (sticker) {
+      set('sticker-price', (el) => { el.textContent = sticker.price; });
+      set('sticker-note', (el) => { el.textContent = `${sticker.note || sticker.name} · ${sticker.format}`; });
+      set('sticker-cta', (el) => {
+        if (sticker.url) { el.href = sticker.url; el.setAttribute('aria-label', `Buy the ${sticker.format} sticker pack for ${sticker.price}`); }
+        else { el.hidden = true; }
+      });
+    }
 
     // ── tiers ──
     set('tiers-grid', (el) => {
@@ -142,7 +153,7 @@
     set('gallery-track', (el) => {
       el.innerHTML = (data.gallery || []).map((g) => `
         <figure class="gallery-item">
-          <img src="${esc(g.src)}" alt="${esc(g.alt)}" loading="lazy">
+          <img src="${esc(g.src)}" alt="${esc(g.alt)}" width="${esc(g.w || 1050)}" height="${esc(g.h || 1400)}" loading="lazy">
           <figcaption class="gallery-caption">${esc(g.caption)}</figcaption>
         </figure>`).join('');
     });
@@ -168,9 +179,7 @@
         }).join('');
       });
       set('sponsor-cta', (el) => {
-        const disc = data.arsenal.disclosure
-          ? `<p style="font-size:.82rem;opacity:.65;margin-bottom:1rem">${esc(data.arsenal.disclosure)}</p>` : '';
-        el.innerHTML = disc + `<p>${esc(data.arsenal.sponsorCta.line)}</p>
+        el.innerHTML = `<p>${esc(data.arsenal.sponsorCta.line)}</p>
           <a class="btn btn-sun" href="${esc(data.arsenal.sponsorCta.url)}">${esc(data.arsenal.sponsorCta.cta)} ✦</a>`;
       });
     }
@@ -248,6 +257,24 @@
     }, { threshold: 0.12 });
     els.forEach((el) => io.observe(el));
   }
+
+  function initScrollAtmosphere() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+    let raf = 0;
+    const paint = () => {
+      raf = 0;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      document.documentElement.style.setProperty('--scroll-progress', progress.toFixed(4));
+    };
+    const request = () => { if (!raf) raf = requestAnimationFrame(paint); };
+    window.addEventListener('scroll', request, { passive: true });
+    window.addEventListener('resize', request);
+    if (reduce && reduce.addEventListener) reduce.addEventListener('change', request);
+    paint();
+  }
+
+  initScrollAtmosphere();
 
   // Prefer fresh JSON over the embedded copy when we're on a real server.
   const embedded = window.SEAUX9_DATA;
