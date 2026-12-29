@@ -178,11 +178,11 @@ window.SEAUX9_DATA = {
       },
       {
         "id": "stickers",
-        "name": "STICKER PACK",
+        "name": "GREEN STICKER PACK",
         "format": "3-Pack",
-        "price": "$4.99",
-        "url": "https://buy.stripe.com/4gM5kEbL79NIaLsa2S1ZS1m",
-        "note": "Logo + Haitian Coat of Arms + 9Society",
+        "price": "$3.69",
+        "url": "https://buy.stripe.com/5kQbJ2dTf8JE7zg6QG1ZS1s",
+        "note": "New green stickers — Logo + Haitian Coat of Arms + 9Society",
         "img": "assets/img/seaux9-logo.png"
       },
       {
@@ -202,17 +202,17 @@ window.SEAUX9_DATA = {
       "cadence": "forever",
       "color": "turquoise",
       "perks": [
-        "First word on shows & drops",
-        "Mailing list exclusives",
-        "Free download surprises"
+        "Music and creative updates by email",
+        "First word on shows, drops and green stickers",
+        "No purchase or paid plan required"
       ],
       "cta": "Join free by email",
-      "url": "https://tally.so/r/D4EQbl"
+      "url": "join/"
     },
     {
       "name": "SUPPORTER",
       "price": "Any amount",
-      "cadence": "one time",
+      "cadence": "one-time gift · not a membership",
       "color": "orange",
       "perks": [
         "Everyone who's ever bought or donated",
@@ -243,7 +243,7 @@ window.SEAUX9_DATA = {
     "line": "Fuel the art directly — any amount, one time or whenever the spirit moves you."
   },
   "mailing": {
-    "url": "https://tally.so/r/D4EQbl",
+    "url": "join/",
     "pitch": "The 9Squad is our free fan community: music and creative updates, livestream and event invitations, and member opportunities. No paid subscription is started by joining."
   },
   "press": [
@@ -402,6 +402,26 @@ window.SEAUX9_DATA = {
     }
   ],
   "posts": [
+    {
+      "id": "a-new-frequency",
+      "date": "2026-12-29",
+      "title": "A new frequency. Same roots.",
+      "body": "The SEAUX 9 world has a new look: Forest, Sage, Lime, Light Green, Cream and Teal. The sound is still rooted in Ayiti and Atlanta, with the whole collective in view. New green stickers are here at $3.69 — see the sticker spotlight and step into the refreshed site.",
+      "tags": [
+        "news",
+        "new-look"
+      ]
+    },
+    {
+      "id": "divine-sound-forming",
+      "date": "2026-12-29",
+      "title": "The Divine Sound is forming",
+      "body": "We are looking for bass, keys, guitar, drums, voices, videographers and creative collaborators who want to build a live show with care. This is a developing independent band, not a promise of paid work. See the roles and share your interest on the band page.",
+      "tags": [
+        "band",
+        "community"
+      ]
+    },
     {
       "id": "welcome-seaux9-art",
       "date": "2026-07-24",

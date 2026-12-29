@@ -258,6 +258,24 @@
     els.forEach((el) => io.observe(el));
   }
 
+  function initScrollAtmosphere() {
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+    let raf = 0;
+    const paint = () => {
+      raf = 0;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      document.documentElement.style.setProperty('--scroll-progress', progress.toFixed(4));
+    };
+    const request = () => { if (!raf) raf = requestAnimationFrame(paint); };
+    window.addEventListener('scroll', request, { passive: true });
+    window.addEventListener('resize', request);
+    if (reduce && reduce.addEventListener) reduce.addEventListener('change', request);
+    paint();
+  }
+
+  initScrollAtmosphere();
+
   // Prefer fresh JSON over the embedded copy when we're on a real server.
   const embedded = window.SEAUX9_DATA;
   if (location.protocol.startsWith('http')) {

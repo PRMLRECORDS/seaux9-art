@@ -7,13 +7,15 @@
   <meta name="description" content="Dodley Joseph better known as Seaux9 is a Haitian rapper, songwriter, and record producer. Since his mainstream debut in 2019 with Field Nxtez, Seaux9 has been regarded as one of the most influential artists of his generation and those to come.">
   <meta property="og:title" content="SEAUX9 — Official Site">
   <meta property="og:description" content="Own the music. Pull up to the shows. Join the 9Squad. Dodley Joseph better known as Seaux9 — Haitian rapper, songwriter, and record producer.">
-  <meta property="og:image" content="assets/img/photos/seaux9-machete-drum.jpg">
+  <meta property="og:image" content="https://seaux9.art/assets/img/photos/seaux9-machete-drum.jpg">
+  <meta property="og:url" content="https://seaux9.art/">
   <meta property="og:type" content="profile">
-<meta name="theme-color" content="#1E2F23">
+  <meta name="theme-color" content="#1E2F23">
+  <link rel="canonical" href="https://seaux9.art/">
   <link rel="icon" type="image/png" href="assets/img/seaux9-logo.png">
   <link rel="preload" href="assets/fonts/WDXL-Latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Kalam-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/style.css?v=20261226">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261229">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -49,6 +51,7 @@
   </svg>
 
   <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#music">Skip to content</a>
 
   <!-- ══ NAV ══ -->
@@ -64,9 +67,10 @@
       <a href="#stickers">Stickers</a>
       <a href="#events">Shows</a>
       <a class="nav-optional" href="#story">Story</a>
+      <a href="band/">Band</a>
       <a href="#tiers">Membership</a>
       <a class="nav-donate" id="nav-donate" href="#" target="_blank" rel="noopener">Donate ♥</a>
-      <a class="nav-cta" href="#connect">Join free</a>
+      <a class="nav-cta" href="join/">Join free</a>
     </nav>
     <details class="nav-mobile">
       <summary>Menu</summary>
@@ -76,9 +80,10 @@
         <a href="#store">Store</a>
         <a href="#stickers">Stickers</a>
         <a href="#events">Shows</a>
+        <a href="band/">The Divine Sound</a>
         <a href="#tiers">Membership</a>
         <a href="gear/">Recommended gear</a>
-        <a href="#connect">Join free</a>
+        <a href="join/">Join free</a>
       </nav>
     </details>
   </header>
@@ -87,6 +92,12 @@
 
     <!-- ══ HERO ══ -->
     <section class="hero hero-split" aria-labelledby="hero-title">
+      <div class="hero-orbit" aria-hidden="true">
+        <span class="orbit orbit-a"></span>
+        <span class="orbit orbit-b"></span>
+        <span class="orbit orbit-c"></span>
+        <b>9</b>
+      </div>
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="hero-collective rise r1">SEAUX 9 &amp; THE DIVINE SOUND</p>
@@ -96,7 +107,7 @@
         <p class="hero-sub rise r4">“I look to elevate our experience through sound.”</p>
         <p class="hero-invite rise r5"><strong>Join the free 9Squad fan community</strong> for music and creative updates, livestream and event invitations, and member opportunities. No purchase or paid subscription is started by joining.</p>
         <div class="hero-ctas rise r6">
-          <a class="btn btn-solid" href="#connect">Join the 9Squad — free</a>
+          <a class="btn btn-solid" href="join/">Join the 9Squad — free</a>
           <a class="btn btn-line" href="#store">Own the music</a>
         </div>
         <p class="hero-next" id="next-show"><!-- NEXT UP rendered by JS --></p>
@@ -108,6 +119,7 @@
         <path class="wave w-aqua" d="M0,60 C120,20 240,100 360,60 C480,20 600,100 720,60 C840,20 960,100 1080,60 C1200,20 1320,100 1440,60" />
         <path class="wave w-red"  d="M0,60 C120,100 240,20 360,60 C480,100 600,20 720,60 C840,100 960,20 1080,60 C1200,100 1320,20 1440,60" />
       </svg>
+      <a class="scroll-cue" href="#music"><span class="scroll-cue-line" aria-hidden="true"></span><span>Scroll into the sound</span></a>
     </section>
 
     <!-- ══ TICKER ══ -->
@@ -140,29 +152,37 @@
       <p class="store-foot">Secure checkout by Stripe · CDs & posters ship with QR + NFC unlock · shirts drop-shipped fresh</p>
     </section>
 
-    <!-- ══ STICKER SPOTLIGHT — existing $4.99 3-pack data only; NOT the separate $3.69 green stickers (checkout URL not yet supplied) ══ -->
+    <!-- ══ STICKER SPOTLIGHT — new green 3-pack at $3.69; new Stripe link, old $4.99 link deactivated ══ -->
     <section class="section sticker-section" id="stickers" aria-labelledby="stickers-title">
       <div class="sticker-card reveal">
         <div class="sticker-art">
-          <img src="assets/img/seaux9-logo.png" alt="SEAUX 9 logo from the current sticker pack" width="600" height="600" loading="lazy">
+          <img src="assets/img/seaux9-logo.png" alt="SEAUX 9 logo from the new green sticker pack" width="600" height="600" loading="lazy">
           <span class="sticker-art-tag">3-PACK</span>
         </div>
         <div class="sticker-copy">
-          <h2 id="stickers-title">THE SEAUX 9 STICKER PACK</h2>
-          <p class="sec-note">A little SEAUX 9 for your case, your wall, your world.</p>
-          <p id="sticker-note">Logo + Haitian Coat of Arms + 9Society.</p>
+          <h2 id="stickers-title">NEW GREEN STICKERS</h2>
+          <p class="sec-note">Fresh color. Same frequency. A little SEAUX 9 for your case, your wall, your world.</p>
+          <p id="sticker-note">New green stickers — Logo + Haitian Coat of Arms + 9Society.</p>
           <ul class="sticker-tags" aria-label="Designs in the 3-pack">
             <li>Logo</li><li>Haitian Coat of Arms</li><li>9Society</li>
           </ul>
           <div class="sticker-price-row">
-            <span class="sticker-price" id="sticker-price">$4.99</span>
-            <a class="btn btn-solid" id="sticker-cta" href="https://buy.stripe.com/4gM5kEbL79NIaLsa2S1ZS1m" target="_blank" rel="noopener">Buy the 3-pack →</a>
+            <span class="sticker-price" id="sticker-price">$3.69</span>
+            <a class="btn btn-solid" id="sticker-cta" href="https://buy.stripe.com/5kQbJ2dTf8JE7zg6QG1ZS1s" target="_blank" rel="noopener">Buy the green 3-pack →</a>
             <a class="btn btn-line" href="#store">See all merch</a>
           </div>
           <p class="sticker-fine">Secure checkout by Stripe. Price and pack details are read from the same product data as the main store.</p>
         </div>
       </div>
     </section>
+
+    <!-- ══ CONTINUOUS SIGNAL BAND ══ -->
+    <div class="signal-band" aria-hidden="true">
+      <div class="signal-track">
+        <span>SEAUX 9</span><i>✦</i><span>THE DIVINE SOUND</span><i>✦</i><span>ELEVATE THE EXPERIENCE</span><i>✦</i><span>THROUGH SOUND</span><i>✦</i>
+        <span>SEAUX 9</span><i>✦</i><span>THE DIVINE SOUND</span><i>✦</i><span>ELEVATE THE EXPERIENCE</span><i>✦</i><span>THROUGH SOUND</span><i>✦</i>
+      </div>
+    </div>
 
     <div class="drip-divider" aria-hidden="true">
       <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
@@ -285,16 +305,30 @@
       <div class="journal" id="posts"><!-- rendered from content --></div>
     </section>
 
+    <!-- ══ JOIN THE BAND / CREATIVE CREW ══ -->
+    <section class="section recruit-section" id="band">
+      <div class="recruit-panel reveal">
+        <p class="hero-collective">SEAUX 9 &amp; THE DIVINE SOUND</p>
+        <h2>HELP&nbsp;SHAPE&nbsp;THE&nbsp;SOUND.</h2>
+        <p class="recruit-lede">We are looking for bass, keys, guitar, drums, voices, videographers and other creative collaborators who want to build a live show and grow together.</p>
+        <p class="recruit-note">This is a developing independent band. Applying does not guarantee acceptance, bookings, income or compensation.</p>
+        <div class="recruit-ctas">
+          <a class="btn btn-solid" href="band/">See the roles &amp; apply →</a>
+          <a class="btn btn-line" href="forms/">All forms &amp; inquiries</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ══ CONNECT / MAILING LIST ══ -->
     <section class="section connect" id="connect">
       <svg class="logo-mark aqua connect-logo"><use href="#s9-logo"/></svg>
       <h2 class="connect-h">JOIN&nbsp;THE&nbsp;<span class="aqua-t">JOURNEY</span></h2>
       <p class="connect-sub" id="mailing-pitch">The 9Squad is our free fan community: music and creative updates, livestream and event invitations, and member opportunities. No paid subscription is started by joining.</p>
       <div class="connect-ctas">
-        <a class="btn btn-solid" id="mailing-cta" href="https://tally.so/r/D4EQbl" target="_blank" rel="noopener">Join the free 9Squad ✦</a>
+        <a class="btn btn-solid" id="mailing-cta" href="join/">Join the free 9Squad ✦</a>
         <a class="btn btn-sun" id="donate-cta" href="#" target="_blank" rel="noopener">Donate ♥</a>
       </div>
-      <p class="connect-sub">The signup opens our current Tally form. It asks for your name, email and phone, plus optional interests. The free community does not require a purchase or start a paid membership.</p>
+      <p class="connect-sub">Free to join. No purchase is needed and no paid membership is started. You choose what you want to hear about.</p>
       <div class="socials" id="socials"><!-- rendered from content --></div>
     </section>
   </main>
@@ -307,15 +341,19 @@
       <span class="foot-dot">✦</span>
       <a href="gear/">Recommended gear</a>
       <span class="foot-dot">✦</span>
+      <a href="band/">The Divine Sound</a>
+      <span class="foot-dot">✦</span>
+      <a href="forms/">Forms &amp; contact</a>
+      <span class="foot-dot">✦</span>
       <a href="https://prmlrecords.com" target="_blank" rel="noopener">A PRML RECORDS artist</a>
       <span class="foot-dot">✦</span>
-      <a href="#connect">Join the 9Squad free</a>
+      <a href="join/">Join the 9Squad free</a>
       <span class="foot-dot">✦</span>
       <span>seaux9.art — until the .com comes home</span>
     </p>
   </footer>
 
   <script src="content/site.data.js"></script>
-  <script src="assets/js/main.js?v=20261226"></script>
+  <script src="assets/js/main.js?v=20261229"></script>
 </body>
 </html>

@@ -19,7 +19,7 @@ Static site, zero build dependencies at runtime, served by GitHub Pages at `seau
 | Hand/body font | Kalam Light/Regular/Bold (woff2, OFL) |
 | Logo | `assets/seaux9-logo.svg` — traced from `Seaux S Logo Final.png`, fills with `currentColor` so CSS can paint it any brand color |
 
-The CSS keeps semantic variable aliases (`--ink`, `--paper`, `--red`, `--aqua`, `--sun`) mapped to the six official colours so older templates change together. Text pairings have been checked against WCAG contrast; do not use Cream text on Lime/Teal/Sage or Teal/Sage on Cream. `preview/join/` is a `noindex` design preview, not a live submission form.
+The CSS keeps semantic variable aliases (`--ink`, `--paper`, `--red`, `--aqua`, `--sun`) mapped to the six official colours so older templates change together. Text pairings have been checked against WCAG contrast; do not use Cream text on Lime/Teal/Sage or Teal/Sage on Cream.
 
 ## Folder map
 
@@ -31,14 +31,18 @@ content/site.json       ★ THE source of truth — edit this
 content/site.data.js    auto-generated from site.json (makes file:// viewing work)
 scripts/build.py        rebuild step (logo injection + data embed)
 scripts/post.py         posting CLI (see below)
+join/index.html         clear free-fan-community page; links to the live Tally signup
+band/index.html         SEAUX 9 & THE DIVINE SOUND roles + interest form (opens email app)
+forms/index.html        hub for all live forms and booking
+card/index.html         direct contact card; no marketing gate
 ```
 
 ## Money (all LIVE Stripe, created 2026-07-25)
 
-- **Store**: 11 payment links (CDs $17.99–$22.22, vinyl $100, digital $9–$22.22, shirt $36 w/ size dropdown, posters $15) — physical items collect US shipping + phone
+- **Store**: music/merch payment links (CDs $17.99–$22.22, vinyl $100, digital $9–$22.22, shirt $36 w/ size dropdown, posters $15); **new green sticker 3-pack $3.69** via `https://buy.stripe.com/5kQbJ2dTf8JE7zg6QG1ZS1s` — physical items collect US shipping + phone
 - **Donations**: custom-amount link `https://donate.stripe.com/3cIdRa3eBaRMdXEdf41ZS1k`
 - **9SQUAD Inner Circle**: $9.99/mo subscription `https://buy.stripe.com/dRm6oIeXj3pkbPwdf41ZS1l`
-- **Mailing list**: Tally `https://tally.so/r/D4EQbl` (segment fans with `?source=` params)
+- **Mailing list**: /join/ explains the free 9Squad and opens Tally `https://tally.so/r/D4EQbl`.
 
 ## Publishing content (the automation)
 
@@ -75,7 +79,7 @@ Flags: `--push` (git add/commit/push → host redeploys) · `--crosspost` (send 
 4. Smoke-check the live URL after deploy. Roll back with `git revert` of the approved merge commit (never force-push).
 5. DNS for `seaux9.art` is at Namecheap registrar nameservers (`dns1/2.registrar-servers.com`), not the visible Cloudflare zone. Do not assume Cloudflare proxy/cache is active.
 
-Do not publish `preview/join/`. It is a review artefact; a consent-aware production form and approved privacy notice must exist first. See `04-WEBSITE-OPERATIONS/seaux9-community-growth/` for the audit, rollout gates and rollback plan.
+The fan signup still uses Tally (the page explains what happens and that no paid plan starts). The band interest page collects no data on this site: it opens the visitor's email app with a prepared message to info@prmlrecords.com. The card page is a direct contact card, not a signup gate. See `04-WEBSITE-OPERATIONS/seaux9-community-growth/` for audit, consent gaps and rollback.
 
 ## Licenses
 
