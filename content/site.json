@@ -1,6 +1,7 @@
 {
   "artist": {
     "name": "SEAUX9",
+    "collective": "SEAUX 9 & THE DIVINE SOUND",
     "tagline": "Artist. Producer. Sonic Shaman.",
     "greeting": "I speak peace onto you. Stay blessed.",
     "bio": "Dodley Joseph better known as Seaux9 is a Haitian rapper, songwriter, and record producer. Since his mainstream debut in 2019 with Field Nxtez, Seaux9 has been regarded as one of the most influential artists of his generation and those to come.",
@@ -204,7 +205,7 @@
         "Mailing list exclusives",
         "Free download surprises"
       ],
-      "cta": "Join free",
+      "cta": "Join free by email",
       "url": "https://tally.so/r/D4EQbl"
     },
     {
@@ -242,7 +243,7 @@
   },
   "mailing": {
     "url": "https://tally.so/r/D4EQbl",
-    "pitch": "Name + email + phone. First word on everything. No spam, ever."
+    "pitch": "The 9Squad is our free fan community: music and creative updates, livestream and event invitations, and member opportunities. No paid subscription is started by joining."
   },
   "press": [
     {
@@ -292,32 +293,38 @@
     {
       "src": "assets/img/photos/seaux9-machete-drum.jpg",
       "alt": "SEAUX9 with djembe drum and machete",
-      "caption": "The warrior child"
+      "caption": "The warrior child",
+      "w": 1600, "h": 1200
     },
     {
       "src": "assets/img/photos/seaux9-fountain.jpg",
       "alt": "SEAUX9 balancing at the water",
-      "caption": "Out of the forest, into the water"
+      "caption": "Out of the forest, into the water",
+      "w": 1050, "h": 1400
     },
     {
       "src": "assets/img/photos/seaux9-studio.jpg",
       "alt": "SEAUX9 in the studio",
-      "caption": "In session"
+      "caption": "In session",
+      "w": 1400, "h": 1050
     },
     {
       "src": "assets/img/photos/seaux9-haiti-flag.jpg",
       "alt": "SEAUX9 holding the Haitian flag",
-      "caption": "Ayiti forever"
+      "caption": "Ayiti forever",
+      "w": 1050, "h": 1400
     },
     {
       "src": "assets/img/photos/seaux9-9squad-woods.jpg",
       "alt": "SEAUX9 with the 9Squad",
-      "caption": "9Squad outside"
+      "caption": "9Squad outside",
+      "w": 1118, "h": 1400
     },
     {
       "src": "assets/img/photos/seaux9-event.jpg",
       "alt": "SEAUX9 at a show",
-      "caption": "In the flesh"
+      "caption": "In the flesh",
+      "w": 1050, "h": 1400
     }
   ],
   "events": [

@@ -9,7 +9,7 @@
   <meta property="og:description" content="Own the music. Pull up to the shows. Join the 9Squad. Dodley Joseph better known as Seaux9 — Haitian rapper, songwriter, and record producer.">
   <meta property="og:image" content="assets/img/photos/seaux9-machete-drum.jpg">
   <meta property="og:type" content="profile">
-  <meta name="theme-color" content="#011627">
+<meta name="theme-color" content="#1E2F23">
   <link rel="icon" type="image/png" href="assets/img/seaux9-logo.png">
   <link rel="preload" href="assets/fonts/WDXL-Latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/Kalam-Regular.woff2" as="font" type="font/woff2" crossorigin>
@@ -49,6 +49,7 @@
   </svg>
 
   <div class="grain" aria-hidden="true"></div>
+  <a class="skip-link" href="#music">Skip to content</a>
 
   <!-- ══ NAV ══ -->
   <header class="nav">
@@ -58,34 +59,50 @@
     </a>
     <nav class="nav-links" aria-label="Main">
       <a href="#music">Music</a>
-      <a href="listen/">Listen</a>
+      <a class="nav-optional" href="listen/">Listen</a>
       <a href="#store">Store</a>
+      <a href="#stickers">Stickers</a>
       <a href="#events">Shows</a>
-      <a href="#story">Story</a>
+      <a class="nav-optional" href="#story">Story</a>
       <a href="#tiers">Membership</a>
       <a class="nav-donate" id="nav-donate" href="#" target="_blank" rel="noopener">Donate ♥</a>
-      <a class="nav-cta" href="#connect">9Squad</a>
+      <a class="nav-cta" href="#connect">Join free</a>
     </nav>
+    <details class="nav-mobile">
+      <summary>Menu</summary>
+      <nav class="nav-mobile-panel" aria-label="Mobile">
+        <a href="#music">Music</a>
+        <a href="listen/">Listen</a>
+        <a href="#store">Store</a>
+        <a href="#stickers">Stickers</a>
+        <a href="#events">Shows</a>
+        <a href="#tiers">Membership</a>
+        <a href="gear/">Recommended gear</a>
+        <a href="#connect">Join free</a>
+      </nav>
+    </details>
   </header>
 
   <main id="top">
 
     <!-- ══ HERO ══ -->
-    <section class="hero hero-split">
+    <section class="hero hero-split" aria-labelledby="hero-title">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-copy">
+        <p class="hero-collective rise r1">SEAUX 9 &amp; THE DIVINE SOUND</p>
         <p class="hero-greeting rise r1">“I speak peace onto you. <em>Stay blessed.</em>”</p>
-        <h1 class="hero-word rise r2" aria-label="SEAUX9">SEAUX<span class="hero-nine">9</span></h1>
+        <h1 class="hero-word rise r2" id="hero-title" aria-label="SEAUX9">SEAUX<span class="hero-nine">9</span></h1>
         <p class="hero-tag rise r3">RAPPER <span class="tick red">✦</span> SONGWRITER <span class="tick sun">✦</span> PRODUCER</p>
         <p class="hero-sub rise r4">“I look to elevate our experience through sound.”</p>
-        <div class="hero-ctas rise r5">
-          <a class="btn btn-solid" href="#store">Own the music</a>
-          <a class="btn btn-line" href="#events">Pull up to a show</a>
+        <p class="hero-invite rise r5"><strong>Join the free 9Squad fan community</strong> for music and creative updates, livestream and event invitations, and member opportunities. No purchase or paid subscription is started by joining.</p>
+        <div class="hero-ctas rise r6">
+          <a class="btn btn-solid" href="#connect">Join the 9Squad — free</a>
+          <a class="btn btn-line" href="#store">Own the music</a>
         </div>
-        <p class="hero-next rise r6" id="next-show"><!-- NEXT UP rendered by JS --></p>
+        <p class="hero-next" id="next-show"><!-- NEXT UP rendered by JS --></p>
       </div>
-      <figure class="hero-photo rise r3" aria-hidden="true">
-        <img src="assets/img/photos/seaux9-machete-drum.jpg" alt="SEAUX9 holding a djembe drum and machete" loading="eager">
+      <figure class="hero-photo rise r3">
+        <img src="assets/img/photos/seaux9-machete-drum.jpg" alt="SEAUX9 holding a djembe drum and machete" width="1600" height="1200" loading="eager" fetchpriority="high">
       </figure>
       <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
         <path class="wave w-aqua" d="M0,60 C120,20 240,100 360,60 C480,20 600,100 720,60 C840,20 960,100 1080,60 C1200,20 1320,100 1440,60" />
@@ -123,6 +140,30 @@
       <p class="store-foot">Secure checkout by Stripe · CDs & posters ship with QR + NFC unlock · shirts drop-shipped fresh</p>
     </section>
 
+    <!-- ══ STICKER SPOTLIGHT — existing 3-pack data only; price is rendered from site.json ══ -->
+    <section class="section sticker-section" id="stickers" aria-labelledby="stickers-title">
+      <div class="sticker-card reveal">
+        <div class="sticker-art">
+          <img src="assets/img/seaux9-logo.png" alt="SEAUX 9 logo from the current sticker pack" width="600" height="600" loading="lazy">
+          <span class="sticker-art-tag">3-PACK</span>
+        </div>
+        <div class="sticker-copy">
+          <h2 id="stickers-title">NEW STICKERS, SAME FREQUENCY</h2>
+          <p class="sec-note">A little SEAUX 9 for your case, your wall, your world.</p>
+          <p id="sticker-note">Logo + Haitian Coat of Arms + 9Society.</p>
+          <ul class="sticker-tags" aria-label="Designs in the 3-pack">
+            <li>Logo</li><li>Haitian Coat of Arms</li><li>9Society</li>
+          </ul>
+          <div class="sticker-price-row">
+            <span class="sticker-price" id="sticker-price">$4.99</span>
+            <a class="btn btn-solid" id="sticker-cta" href="https://buy.stripe.com/4gM5kEbL79NIaLsa2S1ZS1m" target="_blank" rel="noopener">Buy the 3-pack →</a>
+            <a class="btn btn-line" href="#store">See all merch</a>
+          </div>
+          <p class="sticker-fine">Secure checkout by Stripe. Price and pack details are read from the same product data as the main store.</p>
+        </div>
+      </div>
+    </section>
+
     <div class="drip-divider" aria-hidden="true">
       <svg viewBox="0 0 1440 90" preserveAspectRatio="none">
         <path d="M0,0 L1440,0 L1440,28 C1380,28 1370,74 1340,74 C1310,74 1315,28 1260,28 C1200,28 1210,52 1180,52 C1150,52 1155,28 1080,28 C1000,28 1010,86 970,86 C930,86 940,28 860,28 C780,28 790,60 750,60 C710,60 720,28 640,28 C560,28 570,78 530,78 C490,78 500,28 420,28 C340,28 350,48 315,48 C280,48 290,28 210,28 C130,28 140,66 105,66 C70,66 80,28 0,28 Z"/>
@@ -157,10 +198,10 @@
       <div class="sec-head">
         <span class="sec-no">04</span>
         <h2>THE&nbsp;INNER&nbsp;CIRCLE</h2>
-        <p class="sec-note">Three doors in. Pick yours.</p>
+        <p class="sec-note">Three doors in. One is a free fan list; two are ways to support with money.</p>
       </div>
       <div class="tiers" id="tiers-grid"><!-- rendered from content --></div>
-      <p class="tiers-foot">Ticketed livestream shows: <b>free for Inner Circle members</b> — everyone else can grab a single-stream ticket per event.</p>
+      <p class="tiers-foot">Free fan signup does not start a paid subscription. Paid memberships are purchased separately through Stripe.</p>
     </section>
 
     <!-- ══ STORY ══ -->
@@ -171,7 +212,7 @@
       </div>
       <div class="story">
         <figure class="story-photo">
-          <img src="assets/img/photos/seaux9-fountain.jpg" alt="SEAUX9 balancing on one leg over water" loading="lazy">
+          <img src="assets/img/photos/seaux9-fountain.jpg" alt="SEAUX9 balancing on one leg over water" width="1050" height="1400" loading="lazy">
           <figcaption class="story-scribble">out of the forest, into the water ↺</figcaption>
         </figure>
         <div class="story-text">
@@ -206,7 +247,7 @@
       <div class="giving-wrap">
         <div class="giving" id="giving-card"><!-- rendered from content --></div>
         <figure class="giving-photo">
-          <img src="assets/img/photos/seaux9-haiti-flag.jpg" alt="SEAUX9 holding the Haitian flag in a greenhouse" loading="lazy">
+          <img src="assets/img/photos/seaux9-haiti-flag.jpg" alt="SEAUX9 holding the Haitian flag in a greenhouse" width="1050" height="1400" loading="lazy">
         </figure>
       </div>
     </section>
@@ -215,10 +256,12 @@
     <section class="section" id="arsenal">
       <div class="sec-head">
         <span class="sec-no">08</span>
-        <h2>THE&nbsp;ARSENAL</h2>
+        <h2>RECOMMENDED&nbsp;GEAR</h2>
         <p class="sec-note" id="arsenal-pitch"></p>
       </div>
+      <p class="gear-disclosure" id="gear-disclosure">As an Amazon Associate, SEAUX9 earns from qualifying purchases. Some links below are affiliate links.</p>
       <div class="gear-grid" id="gear-grid"><!-- rendered from content --></div>
+      <a class="btn btn-line gear-all" href="gear/">See the full recommended gear list →</a>
       <div class="sponsor-cta reveal" id="sponsor-cta"><!-- rendered from content --></div>
     </section>
 
@@ -245,12 +288,13 @@
     <!-- ══ CONNECT / MAILING LIST ══ -->
     <section class="section connect" id="connect">
       <svg class="logo-mark aqua connect-logo"><use href="#s9-logo"/></svg>
-      <h2 class="connect-h">JOIN&nbsp;THE&nbsp;<span class="aqua-t">9SQUAD</span></h2>
-      <p class="connect-sub" id="mailing-pitch">Name + email + phone. First word on everything. No spam, ever.</p>
+      <h2 class="connect-h">JOIN&nbsp;THE&nbsp;<span class="aqua-t">JOURNEY</span></h2>
+      <p class="connect-sub" id="mailing-pitch">The 9Squad is our free fan community: music and creative updates, livestream and event invitations, and member opportunities. No paid subscription is started by joining.</p>
       <div class="connect-ctas">
-        <a class="btn btn-solid" id="mailing-cta" href="#" target="_blank" rel="noopener">Get on the list ✦</a>
+        <a class="btn btn-solid" id="mailing-cta" href="https://tally.so/r/D4EQbl" target="_blank" rel="noopener">Join the free 9Squad ✦</a>
         <a class="btn btn-sun" id="donate-cta" href="#" target="_blank" rel="noopener">Donate ♥</a>
       </div>
+      <p class="connect-sub">The signup opens our current Tally form. It asks for your name, email and phone, plus optional interests. The free community does not require a purchase or start a paid membership.</p>
       <div class="socials" id="socials"><!-- rendered from content --></div>
     </section>
   </main>
@@ -261,7 +305,11 @@
     <p class="foot-legal">
       <span>SEAUX9 © <span id="yr">2026</span></span>
       <span class="foot-dot">✦</span>
+      <a href="gear/">Recommended gear</a>
+      <span class="foot-dot">✦</span>
       <a href="https://prmlrecords.com" target="_blank" rel="noopener">A PRML RECORDS artist</a>
+      <span class="foot-dot">✦</span>
+      <a href="#connect">Join the 9Squad free</a>
       <span class="foot-dot">✦</span>
       <span>seaux9.art — until the .com comes home</span>
     </p>
