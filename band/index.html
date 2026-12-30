@@ -4,11 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Join SEAUX 9 &amp; THE DIVINE SOUND | Musicians &amp; Creative Crew</title>
-<meta name="description" content="Bass, keys, guitar, drums, voices, videographers and creative collaborators: share your interest in building SEAUX 9 & THE DIVINE SOUND. Applications do not guarantee acceptance, work or compensation.">
+<meta name="description" content="Tell us if you want to join SEAUX 9 & THE DIVINE SOUND or just be in the PRML music database. Applications do not guarantee acceptance, work or compensation.">
 <meta name="theme-color" content="#1E2F23">
 <link rel="canonical" href="https://seaux9.art/band/">
 <meta property="og:title" content="Join SEAUX 9 & THE DIVINE SOUND">
-<meta property="og:description" content="Help shape the sound. See the roles, the honest disclosure and the interest form.">
+<meta property="og:description" content="Help shape the sound. Choose whether to join the band or stay in the PRML music database.">
 <meta property="og:url" content="https://seaux9.art/band/">
 <meta property="og:image" content="https://seaux9.art/assets/img/photos/seaux9-studio.jpg">
 <link rel="icon" type="image/png" href="../assets/img/seaux9-logo.png">
@@ -38,31 +38,18 @@
   .band-form { background: var(--ink-2); border: 3px solid var(--light-green); border-radius: 20px; padding: clamp(1.2rem,4vw,2rem); box-shadow: 10px 11px 0 color-mix(in srgb,var(--teal) 60%,transparent); }
   .band-form h2 { font-family: var(--disp); font-size: clamp(2rem,5vw,2.8rem); font-weight: 400; color: var(--cream); line-height: 1; }
   .band-form .intro { color: var(--cream); margin: .6rem 0 1.2rem; font-size: .95rem; }
-  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .9rem 1rem; }
-  .field { margin-bottom: .95rem; }
-  .field.full { grid-column: 1 / -1; }
-  .field label, .field legend { display: block; font-weight: 700; color: var(--cream); margin-bottom: .3rem; }
-  .field .optional { font-weight: 300; font-size: .9rem; }
-  .field .hint { display: block; font-weight: 300; font-size: .85rem; color: var(--cream); opacity: .86; margin-top: .3rem; }
-  .field input, .field select, .field textarea { width: 100%; min-height: 46px; padding: .6rem .7rem; border-radius: 8px; border: 2px solid color-mix(in srgb,var(--cream) 55%,transparent); background: var(--forest); color: var(--cream); font: inherit; font-size: 1rem; }
-  .field textarea { min-height: 90px; resize: vertical; }
-  .field input::placeholder, .field textarea::placeholder { color: color-mix(in srgb,var(--cream) 64%,transparent); }
-  .field fieldset { border: 0; min-width: 0; }
-  .role-checks { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem .8rem; margin: .5rem 0 0; }
-  .role-checks label, .consent { display: flex; gap: .55rem; align-items: flex-start; font-weight: 400; color: var(--cream); }
-  .role-checks input, .consent input { width: 1.1rem; height: 1.1rem; margin-top: .25rem; accent-color: var(--lime); flex: none; }
-  .consent { border-top: 2px dotted color-mix(in srgb,var(--cream) 35%,transparent); padding-top: 1rem; margin: 1rem 0; font-size: .93rem; }
-  .band-form .btn { width: 100%; border: 0; cursor: pointer; min-height: 48px; }
+  .band-form .intro strong { color: var(--lime); }
+  .band-form .open-link { margin: 1rem 0; }
+  .band-form-embed { margin: 1.2rem 0 1rem; border-radius: 14px; overflow: hidden; background: var(--cream); }
+  .band-form-embed iframe { display: block; width: 100%; height: 940px; border: 0; }
   .band-form .note { margin-top: .8rem; color: var(--cream); opacity: .88; font-size: .86rem; }
-  .form-status { margin-top: 1rem; padding: .8rem; border: 2px solid var(--lime); border-radius: 10px; color: var(--cream); font-weight: 400; }
-  .form-status[hidden] { display: none; }
   .band-next { margin-top: 2.6rem; }
   .band-next h2 { font-family: var(--disp); font-weight: 400; color: var(--light-green); font-size: clamp(2rem,5vw,3rem); line-height: 1; }
   .band-next p { max-width: 74ch; margin-top: .8rem; }
   .band-footer { border-top: 1px solid color-mix(in srgb,var(--teal) 25%,transparent); padding: 1.5rem clamp(1rem,4vw,2rem); text-align: center; font-size: .9rem; }
   .band-footer a { color: var(--light-green); }
   @media (max-width: 900px) { .band-grid { grid-template-columns: 1fr; } }
-  @media (max-width: 620px) { .form-grid, .role-checks { grid-template-columns: 1fr; } .band-head { align-items: flex-start; } }
+  @media (max-width: 620px) { .band-head { align-items: flex-start; } .band-form-embed iframe { height: 1040px; } }
 </style>
 </head>
 <body>
@@ -103,159 +90,30 @@
       </section>
       <section class="band-card" aria-labelledby="privacy-note">
         <h2 id="privacy-note">YOUR DETAILS</h2>
-        <p>We use the information you share to review your interest and reply. Do not send passwords, payment details, government IDs or health information. Only include links you are comfortable sharing with the SEAUX 9 team. If you have a question, email <a href="mailto:info@prmlrecords.com" style="color:var(--light-green)">info@prmlrecords.com</a>.</p>
+        <p>We use the information you share to review your interest, reply, and maintain our music database. Do not send passwords, payment details, government IDs or health information. Only include links you are comfortable sharing with the SEAUX 9 team. If you have a question, email <a href="mailto:info@prmlrecords.com" style="color:var(--light-green)">info@prmlrecords.com</a>.</p>
       </section>
     </aside>
 
     <section class="band-form" aria-labelledby="application-title">
       <h2 id="application-title">SHARE YOUR INTEREST.</h2>
-      <p class="intro">Fill this out and press the button. It opens your email app with your answers; nothing is sent until you press send there. You can also email the same details to <a href="mailto:info@prmlrecords.com" style="color:var(--light-green)">info@prmlrecords.com</a>.</p>
-      <form id="band-form" action="mailto:info@prmlrecords.com" method="post" enctype="text/plain">
-        <div class="form-grid">
-          <div class="field">
-            <label for="full-name">Full name</label>
-            <input id="full-name" name="full_name" type="text" autocomplete="name" required>
-          </div>
-          <div class="field">
-            <label for="preferred-name">Preferred name <span class="optional">(optional)</span></label>
-            <input id="preferred-name" name="preferred_name" type="text" autocomplete="given-name">
-          </div>
-          <div class="field">
-            <label for="email">Email address</label>
-            <input id="email" name="email" type="email" autocomplete="email" required>
-          </div>
-          <div class="field">
-            <label for="phone">Phone number <span class="optional">(optional)</span></label>
-            <input id="phone" name="phone" type="tel" autocomplete="tel">
-          </div>
-          <div class="field">
-            <label for="instagram">Instagram username <span class="optional">(optional)</span></label>
-            <input id="instagram" name="instagram" type="text" inputmode="text" placeholder="@handle">
-          </div>
-          <div class="field">
-            <label for="location">City or general location</label>
-            <input id="location" name="location" type="text" autocomplete="address-level2" placeholder="City, state/region, country" required>
-          </div>
-          <div class="field full">
-            <fieldset>
-              <legend>Which role(s) are you interested in?</legend>
-              <div class="role-checks">
-                <label><input type="checkbox" name="roles" value="Bass"> Bass player</label>
-                <label><input type="checkbox" name="roles" value="Keyboard"> Keyboard player</label>
-                <label><input type="checkbox" name="roles" value="Guitar"> Guitar player</label>
-                <label><input type="checkbox" name="roles" value="Backup guitarist"> Backup guitarist</label>
-                <label><input type="checkbox" name="roles" value="Drummer"> Drummer</label>
-                <label><input type="checkbox" name="roles" value="Backup singer"> Backup singer</label>
-                <label><input type="checkbox" name="roles" value="Videographer"> Videographer</label>
-                <label><input type="checkbox" name="roles" value="Other creative collaborator"> Other creative collaborator</label>
-              </div>
-            </fieldset>
-          </div>
-          <div class="field">
-            <label for="experience">Years of experience <span class="optional">(optional)</span></label>
-            <input id="experience" name="years_experience" type="number" min="0" step="1" inputmode="numeric">
-          </div>
-          <div class="field">
-            <label for="rehearsal-days">Typical days available for rehearsal</label>
-            <input id="rehearsal-days" name="rehearsal_days" type="text" placeholder="e.g. weekday evenings, Saturdays" required>
-          </div>
-          <div class="field full">
-            <label for="influences">Musical influences <span class="optional">(optional)</span></label>
-            <input id="influences" name="influences" type="text">
-          </div>
-          <div class="field full">
-            <label for="availability">Availability</label>
-            <textarea id="availability" name="availability" placeholder="Tell us how you could take part: rehearsals, recording, live shows, video days." required></textarea>
-          </div>
-          <div class="field">
-            <label for="currently-performing">Do you currently perform with another band? <span class="optional">(optional)</span></label>
-            <input id="currently-performing" name="currently_performing" type="text">
-          </div>
-          <div class="field">
-            <label for="transportation">Transportation <span class="optional">(optional)</span></label>
-            <input id="transportation" name="transportation" type="text" placeholder="For example: own car, rideshare, rehearsal space is accessible">
-          </div>
-          <div class="field">
-            <label for="mobility">Are you able to travel? <span class="optional">(optional)</span></label>
-            <select id="mobility" name="can_travel">
-              <option value="">Prefer not to say</option>
-              <option value="Yes, locally">Yes, locally</option>
-              <option value="Yes, regionally">Yes, regionally</option>
-              <option value="Yes, with notice">Yes, with notice</option>
-              <option value="No">No</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="travel-capabilities">Travel capabilities <span class="optional">(optional)</span></label>
-            <input id="travel-capabilities" name="travel_capabilities" type="text" placeholder="Regions, limits, notes">
-          </div>
-          <div class="field full">
-            <label for="links">Links to performance footage, social profiles, music or portfolio</label>
-            <textarea id="links" name="links" placeholder="One https:// link per line. Optional."></textarea>
-          </div>
-          <div class="field full">
-            <label for="comments">Additional comments <span class="optional">(optional)</span></label>
-            <textarea id="comments" name="comments"></textarea>
-          </div>
-        </div>
-        <label class="consent"><input id="consent" type="checkbox" name="consent_store_review" required> I agree that the SEAUX 9 team may store and review this application to consider me for band and creative opportunities. I understand that submitting it does not guarantee acceptance, an audition, paid work, bookings or future compensation.</label>
-        <button class="btn btn-solid" type="submit">Prepare application email →</button>
-        <p class="note">This opens your email app with your answers. It does not submit anything on this page or store your details in this website.</p>
-        <p class="form-status" id="form-status" role="status" aria-live="polite" hidden></p>
-      </form>
+      <p class="intro">Tell us whether you want to join SEAUX 9 &amp; THE DIVINE SOUND or just be in the PRML music database. The form is hosted on HeyForm and takes about two minutes.</p>
+      <p class="intro"><strong>New:</strong> choose “Join the band” or “Music database only.” You can also say whether we may text you about band opportunities. Text consent is optional and is not required to submit the form.</p>
+      <p class="open-link"><a class="btn btn-solid" href="https://forms.prmlrecords.com/form/I58S2Qzt" target="_blank" rel="noopener">Open the interest form ↗</a></p>
+      <div class="band-form-embed">
+        <iframe title="SEAUX9 &amp; THE DIVINE SOUND — Band and Music Database Interest Form" src="https://forms.prmlrecords.com/form/I58S2Qzt" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <p class="consent-note">By submitting the form, you agree to our <a href="https://prmlrecords.com/termsofservice.html" target="_blank" rel="noopener">Terms of Service</a> and <a href="https://prmlrecords.com/privacypolicy.html" target="_blank" rel="noopener">Privacy Policy</a>. <span class="brand-note">SEAUX9 is a PRML Records artist brand.</span></p>
+      <p class="note">The form opens on HeyForm. If the embedded form does not load, use the button above.</p>
     </section>
   </div>
 
   <section class="band-next" aria-labelledby="next-title">
     <h2 id="next-title">WHAT HAPPENS NEXT?</h2>
-    <p>The SEAUX 9 team will review what you share. An administrator may follow up by email to ask for more information, to shortlist you, or to invite you to an audition. An invitation to audition is not a promise of a place, payment or bookings. If you are not selected now, you can ask to be considered for future opportunities.</p>
+    <p>The SEAUX 9 team will review what you share. If you asked to join the band, an administrator may follow up by email to ask for more information, to shortlist you, or to invite you to an audition. An invitation to audition is not a promise of a place, payment or bookings. If you chose music database only, we will keep your information for future opportunities and will not invite you to the band unless you ask.</p>
   </section>
 </main>
 <footer class="band-footer">
   <p>SEAUX 9 &amp; THE DIVINE SOUND · <a href="../forms/">All forms &amp; inquiries</a> · <a href="../index.html">Back to seaux9.art</a></p>
 </footer>
-<script>
-  (function () {
-    var form = document.getElementById('band-form');
-    if (!form) return;
-    form.addEventListener('submit', function (event) {
-      event.preventDefault();
-      if (!form.reportValidity()) return;
-      var data = new FormData(form);
-      var roles = data.getAll('roles');
-      if (!roles.length) {
-        document.getElementById('form-status').hidden = false;
-        document.getElementById('form-status').textContent = 'Choose at least one role, or choose “Other creative collaborator”.';
-        return;
-      }
-      var lines = [
-        'FULL NAME: ' + data.get('full_name'),
-        'PREFERRED NAME: ' + (data.get('preferred_name') || ''),
-        'EMAIL: ' + data.get('email'),
-        'PHONE: ' + (data.get('phone') || ''),
-        'INSTAGRAM: ' + (data.get('instagram') || ''),
-        'LOCATION: ' + data.get('location'),
-        'ROLE(S): ' + roles.join(', '),
-        'YEARS OF EXPERIENCE: ' + (data.get('years_experience') || ''),
-        'MUSICAL INFLUENCES: ' + (data.get('influences') || ''),
-        'AVAILABILITY: ' + data.get('availability'),
-        'REHEARSAL DAYS: ' + data.get('rehearsal_days'),
-        'CURRENTLY PERFORMING: ' + (data.get('currently_performing') || ''),
-        'TRANSPORTATION: ' + (data.get('transportation') || ''),
-        'ABLE TO TRAVEL: ' + (data.get('can_travel') || ''),
-        'TRAVEL CAPABILITIES: ' + (data.get('travel_capabilities') || ''),
-        'PORTFOLIO / SOCIAL LINKS: ' + (data.get('links') || ''),
-        'ADDITIONAL COMMENTS: ' + (data.get('comments') || ''),
-        'CONSENT TO STORE & REVIEW: Yes'
-      ];
-      var subject = 'SEAUX 9 & THE DIVINE SOUND — Interest from ' + (data.get('preferred_name') || data.get('full_name'));
-      var mailto = 'mailto:info@prmlrecords.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n\n'));
-      var status = document.getElementById('form-status');
-      status.hidden = false;
-      status.textContent = 'Opening your email app with the application filled in. Nothing has been sent yet — press Send in your email app. If no app opens, email info@prmlrecords.com with the same details.';
-      window.location.href = mailto;
-    });
-  })();
-</script>
 </body>
 </html>
