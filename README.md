@@ -56,13 +56,15 @@ All SEAUX9 forms are powered by PRML Records and run on the self-hosted form ser
 | Booking & collaboration | https://forms.prmlrecords.com/form/LMX1doJX |
 | Band & music database | https://forms.prmlrecords.com/form/I58S2Qzt |
 
-The fan and booking forms carry hidden fields `source` and `nfc`. The private NFC link is:
+The fan and booking forms carry hidden fields `source` and `nfc`; the fan form also carries `session`. The private NFC link is:
 
 ```text
 https://seaux9.art/level99
 ```
 
-Use `?src=<device-code>` for a specific NFC device, for example `https://seaux9.art/level99?src=nfc-card-01`. The page is unlisted, sets `noindex,nofollow`, and is not in the sitemap or main navigation. It is a static game start page: TAP TO START, a loading screen with a 3D breathing logo, then it navigates to the full-page 9Squad form. The device code is passed into the form, and the page records a non-personal tap count through `POST /api/seaux9/tap`. After the form, the completion redirect lands on `/level99/welcome/`, which has the Level 99 socials and the optional donate link. The contact card remains at `/card/`. Do not add the page to the public nav unless the owner wants the invite public.
+Use `?src=<device-code>` for a specific NFC device, for example `https://seaux9.art/level99?src=nfc-card-01`. The page is unlisted, sets `noindex,nofollow`, and is not in the sitemap or main navigation. It is a static game start page: TAP TO START, a loading screen with a 3D breathing logo, then it navigates to `/level99/form/`, which hosts the full-page 9Squad form in an iframe. The device code is passed into the form, and the start page records a non-personal tap count through `POST /api/seaux9/tap`.
+
+`/level99/form/` generates a random per-visit token, passes it to the form as the hidden `session` field, and polls `GET /api/seaux9/form-status?token=...`. The fan form's HeyForm webhook posts each submission to `/api/seaux9/form-signal/<secret>`; the Worker stores only `{done, donate}` for that token (30-minute TTL) and the wrapper redirects to `/level99/welcome/`. The last form question (`s9_donate`) sets `?donate=1` or `?donate=0`; the welcome page hides the donation section when the visitor declined. If the form is opened directly instead of through the wrapper, the thank-you screen includes a link to the Level 99 page. The welcome page has the socials and the optional donate link. The contact card remains at `/card/`. Do not add the page to the public nav unless the owner wants the invite public.
 
 The owner dashboard is at https://seaux9.art/dashboard. It is served by the separate Cloudflare Worker `seaux9-dashboard` (own KV, cookie, secret and login) and is not part of the PRML admin. See `seaux9-worker/README.md`.
 
@@ -103,7 +105,7 @@ Flags: `--push` (git add/commit/push → host redeploys) · `--crosspost` (send 
 4. Smoke-check the live URL after deploy. Roll back with `git revert` of the approved merge commit (never force-push).
 5. `seaux9.art` DNS is on Cloudflare (`jamie`/`sage.ns.cloudflare.com`); the static site still publishes from GitHub Pages. The Worker routes `/dashboard*` and `/api/seaux9*` are separate from GitHub Pages.
 
-The fan signup and booking forms are hosted on the self-hosted form service; submissions live in its admin. The site does not store form submissions itself. The HeyForm badge is hidden in the form theme and replaced with “Powered by PRML RECORDS”. The card page is a direct contact card, not a signup gate. See `04-WEBSITE-OPERATIONS/seaux9-community-growth/` for the earlier audit and consent notes.
+The fan signup and booking forms are hosted on the self-hosted form service; submissions live in its admin. The site does not store form submissions itself. The form badge is hidden in the form theme and replaced with “Powered by PRML RECORDS”; no SEAUX9 page mentions HeyForm. For the fan form, the Worker receives only the completion signal (`{done, donate}` keyed by the one-time session token), never the answers. The card page is a direct contact card, not a signup gate. See `04-WEBSITE-OPERATIONS/seaux9-community-growth/` for the earlier audit and consent notes.
 
 ## Licenses
 
