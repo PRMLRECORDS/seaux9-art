@@ -149,7 +149,7 @@
     <div class="l99-join-inner">
       <div class="l99-join-copy">
         <p class="l99-kicker l99-kicker--ink"><span class="l99-kicker-dot" aria-hidden="true"></span>THE INVITATION</p>
-        <h2 id="join-title">STAY IN <span>THE LOOP.</span></h2>
+        <h2 id="join-title" tabindex="-1">STAY IN <span>THE LOOP.</span></h2>
         <p class="l99-join-lede">Tell us what you want first. We will keep it to the good stuff: new music, live invites, drops, and ways to pull up.</p>
         <ul class="l99-check-list">
           <li>Free 9Squad fan community</li>
@@ -157,7 +157,8 @@
           <li>Ask to be removed at any time</li>
           <li>Your information stays with the SEAUX9 team</li>
         </ul>
-      <p class="l99-alt">Here for a show, press, or a collab? <a href="https://forms.prmlrecords.com/form/LMX1doJX?source=level99" data-booking-link>Open the booking form</a>.</p>
+        <p class="l99-alt">Here for a show, press, or a collab? <a href="https://forms.prmlrecords.com/form/LMX1doJX?source=level99" data-booking-link>Open the booking form</a>.</p>
+        <p class="l99-alt">Want the quick contact card? <a href="../card/">Open the SEAUX9 card</a>.</p>
         <p class="l99-code">INVITE CODE <strong data-invite-code>LEVEL 99</strong></p>
       </div>
 
@@ -199,6 +200,7 @@
   <nav class="l99-foot-links" aria-label="Footer">
     <a href="../index.html">Home</a>
     <a href="../join/">9Squad</a>
+    <a href="../card/">Card</a>
     <a href="../forms/">Forms</a>
     <a href="https://prmlrecords.com/termsofservice.html" target="_blank" rel="noopener">Terms</a>
     <a href="https://prmlrecords.com/privacypolicy.html" target="_blank" rel="noopener">Privacy</a>
@@ -206,6 +208,61 @@
     <a href="https://www.tiktok.com/@officialseaux9" target="_blank" rel="noopener">TikTok</a>
   </nav>
 </footer>
+
+<div class="l99-start" id="start-screen" role="dialog" aria-modal="true" aria-labelledby="start-title" hidden>
+  <div class="l99-start-grid" aria-hidden="true"></div>
+
+  <div class="l99-start-screen" id="start-home">
+    <div class="l99-start-copy">
+      <p class="l99-kicker"><span class="l99-kicker-dot" aria-hidden="true"></span>SEAUX9 &amp; THE DIVINE SOUND</p>
+      <p class="l99-start-pres">PRESENTS</p>
+      <h2 id="start-title">LEVEL <span>99</span></h2>
+      <p class="l99-start-sub">A 9SQUAD GAME</p>
+      <p class="l99-start-line">Tap in. Unlock the frequency. Tell us who you are.</p>
+      <button class="l99-start-btn" id="start-btn" type="button">TAP TO START</button>
+      <p class="l99-start-meta">PLAYER 1 / READY <span>NO DOWNLOAD</span></p>
+      <div class="l99-start-links">
+        <a href="../card/">View the card</a>
+        <a href="#join" data-skip-intro>Skip intro</a>
+      </div>
+    </div>
+    <div class="l99-start-art" aria-hidden="true">
+      <div class="l99-coin">
+        <div class="l99-coin-face l99-coin-front"><span>99</span></div>
+        <div class="l99-coin-face l99-coin-back"><span class="l99-logo"></span></div>
+      </div>
+      <figure class="l99-start-photo">
+        <img src="../assets/img/photos/seaux9-machete-drum.jpg" alt="" width="1600" height="1200">
+      </figure>
+      <span class="l99-start-tag">PLAYER 1</span>
+      <span class="l99-start-tag l99-start-tag--two">LV. 99</span>
+    </div>
+  </div>
+
+  <div class="l99-start-boot" id="start-boot" hidden>
+    <div class="l99-boot-card">
+      <span class="l99-logo l99-boot-logo" aria-hidden="true"></span>
+      <p class="l99-boot-kicker">SEAUX9 &amp; THE DIVINE SOUND</p>
+      <p class="l99-boot-title">LOADING <span>LEVEL 99</span></p>
+      <div class="l99-boot-bar" id="boot-progress" role="progressbar" aria-label="Loading Level 99" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="boot-fill"></span></div>
+      <p class="l99-boot-status" id="boot-status" role="status" aria-live="polite">Booting the frequency...</p>
+      <p class="l99-boot-hint">Do not tap anything. Let the room tune.</p>
+    </div>
+  </div>
+
+  <div class="l99-start-welcome" id="start-welcome" hidden>
+    <div class="l99-welcome-inner">
+      <p class="l99-kicker"><span class="l99-kicker-dot" aria-hidden="true"></span>LEVEL 99 UNLOCKED</p>
+      <h2 id="welcome-title">WELCOME.<br>YOU ARE NOW <span>LEVEL 99.</span></h2>
+      <p class="l99-welcome-sub">But first. Tell us who you are.</p>
+      <button class="l99-btn l99-btn--lime" id="enter-btn" type="button">Tell us who you are</button>
+      <div class="l99-start-links">
+        <a href="../card/">View the card</a>
+        <button type="button" class="l99-linkbtn" id="replay-btn">Replay intro</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 <script src="level99.js?v=20261231" defer></script>
 </body>

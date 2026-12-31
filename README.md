@@ -61,7 +61,7 @@ The fan and booking forms carry hidden fields `source` and `nfc`. The private NF
 https://seaux9.art/level99
 ```
 
-Use `?src=<device-code>` for a specific NFC device, for example `https://seaux9.art/level99?src=nfc-card-01`. The page is unlisted, sets `noindex,nofollow`, and is not in the sitemap or main navigation. It shows the 9Squad HeyForm inline, passes the device code into the form, and records a non-personal tap count through `POST /api/seaux9/tap`. Do not add the page to the public nav unless the owner wants the invite public.
+Use `?src=<device-code>` for a specific NFC device, for example `https://seaux9.art/level99?src=nfc-card-01`. The page is unlisted, sets `noindex,nofollow`, and is not in the sitemap or main navigation. It opens with a game-style start screen (TAP TO START), a loading sequence, “Welcome. You are now level 99.”, then the 9Squad HeyForm inline. The device code is passed into the form, and the page records a non-personal tap count through `POST /api/seaux9/tap`. `?skip=1` skips the intro. The contact card remains at `/card/`. Do not add the page to the public nav unless the owner wants the invite public.
 
 The owner dashboard is at https://seaux9.art/dashboard. It is served by the separate Cloudflare Worker `seaux9-dashboard` (own KV, cookie, secret and login) and is not part of the PRML admin. See `seaux9-worker/README.md`.
 
