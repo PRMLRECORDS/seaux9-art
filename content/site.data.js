@@ -345,7 +345,7 @@ window.SEAUX9_DATA = {
       "city": "Atlanta, GA",
       "info": "Waterfalls & Vibes — Afrobeats by the falls. Live music, community, nonprofits in the park.",
       "cta": "RSVP",
-      "link": "https://tally.so/r/XxdLQY?source=site",
+      "link": "",
       "livestream": false
     },
     {
@@ -371,7 +371,7 @@ window.SEAUX9_DATA = {
       "city": "Atlanta, GA",
       "info": "Live band, drum circle, arts & crafts. Games 4–6, performance 7–10.",
       "cta": "Details",
-      "link": "https://tally.so/r/D4EQbl",
+      "link": "",
       "livestream": false
     },
     {
@@ -384,7 +384,7 @@ window.SEAUX9_DATA = {
       "city": "Atlanta, GA 30310",
       "info": "With King Julian (@KINGju16). Haitian · Latin · House · Hip-Hop · Afro Freedom Househop. $20 artists & enthusiasts · $10 w/ student ID · $40 photography.",
       "cta": "Pull up",
-      "link": "https://tally.so/r/D4EQbl?source=stilllife",
+      "link": "",
       "livestream": false
     },
     {
@@ -397,7 +397,7 @@ window.SEAUX9_DATA = {
       "city": "Atlanta, GA 30314",
       "info": "Classic cars, bikes, and a live SEAUX9 set — family friendly on the West Side.",
       "cta": "Details",
-      "link": "https://tally.so/r/D4EQbl?source=carshow",
+      "link": "",
       "livestream": false
     }
   ],
