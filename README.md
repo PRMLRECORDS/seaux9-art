@@ -31,10 +31,11 @@ content/site.json       ★ THE source of truth — edit this
 content/site.data.js    auto-generated from site.json (makes file:// viewing work)
 scripts/build.py        rebuild step (logo injection + data embed)
 scripts/post.py         posting CLI (see below)
-join/index.html         free 9Squad page; opens the live HeyForm signup
-band/index.html         SEAUX 9 & THE DIVINE SOUND roles + HeyForm interest form
-forms/index.html        hub for all live forms and booking (all HeyForm)
-level99/index.html      unlisted NFC invite page (noindex, not in nav or sitemap)
+join/index.html         free 9Squad page; opens the full-page signup
+band/index.html         SEAUX 9 & THE DIVINE SOUND roles + embedded interest form
+forms/index.html        hub for all live forms and booking
+level99/index.html      unlisted NFC start page (noindex, not in nav or sitemap)
+level99/welcome/        post-form Level 99 page with socials and the optional donate link
 card/index.html         direct contact card; no marketing gate
 ```
 
@@ -43,11 +44,11 @@ card/index.html         direct contact card; no marketing gate
 - **Store**: music/merch payment links (CDs $17.99–$22.22, vinyl $100, digital $9–$22.22, shirt $36 w/ size dropdown, posters $15); **new green sticker 3-pack $3.69** via `https://buy.stripe.com/5kQbJ2dTf8JE7zg6QG1ZS1s` — physical items collect US shipping + phone
 - **Donations**: custom-amount link `https://donate.stripe.com/3cIdRa3eBaRMdXEdf41ZS1k`
 - **9SQUAD Inner Circle**: $9.99/mo subscription `https://buy.stripe.com/dRm6oIeXj3pkbPwdf41ZS1l`
-- **Fan signup**: /join/ explains the free 9Squad and opens the live HeyForm signup.
+- **Fan signup**: /join/ explains the free 9Squad and opens the full-page signup.
 
 ## Forms and the Level 99 NFC invite
 
-All SEAUX9 forms run on the PRML-hosted HeyForm at `forms.prmlrecords.com`. The SEAUX9 forms are:
+All SEAUX9 forms are powered by PRML Records and run on the self-hosted form service at `forms.prmlrecords.com`. The SEAUX9 forms are:
 
 | Form | Public URL |
 |---|---|
@@ -61,7 +62,7 @@ The fan and booking forms carry hidden fields `source` and `nfc`. The private NF
 https://seaux9.art/level99
 ```
 
-Use `?src=<device-code>` for a specific NFC device, for example `https://seaux9.art/level99?src=nfc-card-01`. The page is unlisted, sets `noindex,nofollow`, and is not in the sitemap or main navigation. It opens with a game-style start screen (TAP TO START), a loading sequence, “Welcome. You are now level 99.”, then the 9Squad HeyForm inline. The device code is passed into the form, and the page records a non-personal tap count through `POST /api/seaux9/tap`. `?skip=1` skips the intro. The contact card remains at `/card/`. Do not add the page to the public nav unless the owner wants the invite public.
+Use `?src=<device-code>` for a specific NFC device, for example `https://seaux9.art/level99?src=nfc-card-01`. The page is unlisted, sets `noindex,nofollow`, and is not in the sitemap or main navigation. It is a static game start page: TAP TO START, a loading screen with a 3D breathing logo, then it navigates to the full-page 9Squad form. The device code is passed into the form, and the page records a non-personal tap count through `POST /api/seaux9/tap`. After the form, the completion redirect lands on `/level99/welcome/`, which has the Level 99 socials and the optional donate link. The contact card remains at `/card/`. Do not add the page to the public nav unless the owner wants the invite public.
 
 The owner dashboard is at https://seaux9.art/dashboard. It is served by the separate Cloudflare Worker `seaux9-dashboard` (own KV, cookie, secret and login) and is not part of the PRML admin. See `seaux9-worker/README.md`.
 
@@ -102,7 +103,7 @@ Flags: `--push` (git add/commit/push → host redeploys) · `--crosspost` (send 
 4. Smoke-check the live URL after deploy. Roll back with `git revert` of the approved merge commit (never force-push).
 5. `seaux9.art` DNS is on Cloudflare (`jamie`/`sage.ns.cloudflare.com`); the static site still publishes from GitHub Pages. The Worker routes `/dashboard*` and `/api/seaux9*` are separate from GitHub Pages.
 
-The fan signup and booking forms are hosted on HeyForm; submissions live in the self-hosted HeyForm admin. The site does not store form submissions itself. The card page is a direct contact card, not a signup gate. See `04-WEBSITE-OPERATIONS/seaux9-community-growth/` for the earlier audit and consent notes.
+The fan signup and booking forms are hosted on the self-hosted form service; submissions live in its admin. The site does not store form submissions itself. The HeyForm badge is hidden in the form theme and replaced with “Powered by PRML RECORDS”. The card page is a direct contact card, not a signup gate. See `04-WEBSITE-OPERATIONS/seaux9-community-growth/` for the earlier audit and consent notes.
 
 ## Licenses
 

@@ -492,7 +492,7 @@ window.SEAUX9_DATA = {
     {
       "name": "YouTube",
       "handle": "SEAUX9",
-      "url": "https://www.youtube.com/channel/UC6TuJPhwlcVTSGKE-WOQlJg"
+      "url": "https://www.youtube.com/c/Seaux9"
     },
     {
       "name": "X",
