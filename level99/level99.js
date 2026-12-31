@@ -1,6 +1,6 @@
 /* SEAUX9 / Level 99 tap page.
    The page is only a start screen. TAP TO START runs the loading sequence,
-   then navigates to the full-page 9Squad HeyForm. No scrolling, no embed. */
+   then navigates to /level99/form/, which hosts the full-page 9Squad form. */
 (function () {
   'use strict';
 
