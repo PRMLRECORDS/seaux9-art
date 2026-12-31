@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var FAN_FORM = 'https://forms.prmlrecords.com/form/L4hFRO8K';
+  var FORM_PAGE = 'https://seaux9.art/level99/form/';
 
   function cleanCode(value) {
     var code = String(value || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '').slice(0, 40);
@@ -13,7 +13,7 @@
 
   var params = new URLSearchParams(window.location.search);
   var source = cleanCode(params.get('src') || params.get('nfc') || 'level99');
-  var formUrl = FAN_FORM + '?source=nfc_tap&nfc=' + encodeURIComponent(source);
+  var formUrl = FORM_PAGE + '?src=' + encodeURIComponent(source);
 
   /* Count the tap if a device code was supplied. No personal data is stored. */
   if (source !== 'level99' && typeof window.fetch === 'function') {

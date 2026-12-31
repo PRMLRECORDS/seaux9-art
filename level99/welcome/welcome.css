@@ -2,6 +2,7 @@
 
 html { scroll-behavior: smooth; }
 .w-page { overflow-x: clip; }
+html[data-donate="no"] .w-donate { display: none; }
 .w-page :focus-visible { outline: 3px solid var(--lime); outline-offset: 4px; }
 .l99-paper :focus-visible { outline-color: var(--forest); }
 .w-page .l99-paper :focus-visible { outline-color: var(--forest); }
