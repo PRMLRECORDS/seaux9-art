@@ -56,8 +56,8 @@
       "maxCents": 15000,
       "priceLabel": "$9.99",
       "priceNote": "Digital album · seven tracks",
-      "stripeProductId": "",
-      "stripePriceId": "",
+      "stripeProductId": "prod_VuzpSuPabG6rkr",
+      "stripePriceId": "price_1Ut9prIEvKUNtDqeQbszDY0b",
       "websiteUnlock": "music.full",
       "featured": true,
       "tracks": [
@@ -144,8 +144,8 @@
       "maxCents": 12000,
       "priceLabel": "$9.99",
       "priceNote": "Digital album · four tracks",
-      "stripeProductId": "",
-      "stripePriceId": "",
+      "stripeProductId": "prod_VuzpUxPCn25ZN3",
+      "stripePriceId": "price_1Ut9prIEvKUNtDqeNHkyhxLb",
       "websiteUnlock": "music.full",
       "featured": false,
       "tracks": [
@@ -208,8 +208,8 @@
       "maxCents": 5000,
       "priceLabel": "$2.22",
       "priceNote": "Digital single · one track",
-      "stripeProductId": "",
-      "stripePriceId": "",
+      "stripeProductId": "prod_Vuzpbr1ZLVXofy",
+      "stripePriceId": "price_1Ut9psIEvKUNtDqeJoOSOIkS",
       "websiteUnlock": "music.full",
       "featured": false,
       "tracks": [
