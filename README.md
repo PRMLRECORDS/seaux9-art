@@ -46,6 +46,49 @@ card/index.html         direct contact card; no marketing gate
 - **9SQUAD Inner Circle**: $9.99/mo subscription `https://buy.stripe.com/dRm6oIeXj3pkbPwdf41ZS1l`
 - **Fan signup**: /join/ explains the free 9Squad and opens the full-page signup.
 
+## Music storefront (`/music/`)
+
+The direct-from-the-artist storefront was added in January 2027. It is the
+shareable paywall page: cover art in shrink wrap, **"Would you like to listen?"**
+on click, 30-second previews, signed-in purchase and owned full-track playback
+and MP3 downloads. No app is required.
+
+- `music/index.html` = the record shelf. `music/<slug>/` = focused release
+  pages. `music/account/` = fan library and downloads (noindex).
+- `content/music.json` is the single source of truth for releases, tracks,
+  prices, previews and Stripe IDs. Edit it, then run
+  `python scripts/build_music.py` to regenerate the static pages and
+  `node tools/build-seaux9-music-data.mjs` (from the workspace root) to update
+  the Worker catalog. `scripts/build_music.py --check` fails when stale.
+- Pricing rule (owner, 2027-01-01): digital singles **$2.22**, digital albums/EPs
+  **$9.99**. Releases out for less than about nine months can use
+  pay-what-you-want: set `"pricingMode": "pwyw"` and fill
+  `minCents` / `suggestedCents` / `maxCents`.
+- Current releases are fixed price: FEELED NOTEZ, VOL. 2 ($9.99, seven-master
+  direct edition), TANBOU DIGITAL ($9.99, four-master direct edition), DIVINE
+  TIMING ($2.22, single). The direct editions include the masters currently in
+  the 9Vault; FIELD NXTEZ remains on `/listen/` and the legacy store until its
+  masters are added.
+- Public previews live in `assets/audio/previews/` (committed, about 5 MB). Full
+  MP3s live in `.tmp/seaux9-music/full/` locally and in the private
+  `seaux9-music` KV namespace; they are never committed or served publicly.
+  `assets/audio/*.wav` raw masters are gitignored.
+- API: `/api/seaux9/music/*` on the existing `seaux9-dashboard` Worker (own
+  `seaux9_music` fan cookie and `SEAUX9_MUSIC_KV`). Checkout creates a Stripe
+  customer + Checkout Session using a fixed or customer-chooses-price Price.
+  A paid Checkout webhook is forwarded from `prml-checkout` to
+  `https://seaux9.art/api/seaux9/music/webhook`; the Worker records the
+  entitlement and unlocks full tracks and downloads. Stripe is the catalog:
+  products carry `website_unlock=music.full`, `release_id`, track count and
+  pricing model metadata.
+- One-time Stripe setup (T2 owner approval): `node
+  tools/create-seaux9-music-stripe.mjs --apply --confirm-live` from the
+  workspace root, then rebuild the Worker catalog. No secret is stored in this
+  repo; keys stay in the gitignored `.secrets/` / `.env`.
+- Fan sign-in is passwordless email magic link. On `seaux9.art` use
+  `/music/account/`; support is `hello@seaux9.art`. Policy links go to the PRML
+  Records privacy and terms pages.
+
 ## Forms and the Level 99 NFC invite
 
 All SEAUX9 forms are powered by PRML Records and run on the self-hosted form service at `forms.prmlrecords.com`. The SEAUX9 forms are:

@@ -417,6 +417,7 @@ body {
 .product-buy:hover { background: var(--lime); color: var(--forest); transform: rotate(-2deg) scale(1.06); }
 .product-buy.soon { background: transparent; color: var(--paper); border: 2px dashed color-mix(in srgb, var(--paper) 40%, transparent); pointer-events: none; opacity: 0.6; }
 .store-foot { margin-top: 2rem; font-size: 0.9rem; opacity: 0.7; text-align: center; }
+.music-cta { margin-top: 2.4rem; text-align: center; }
 
 /* ══ TIERS ══ */
 .tiers { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.6rem; align-items: stretch; }

@@ -1,1 +1,5 @@
 .firecrawl/
+# Raw WAV masters stay local; only generated MP3 previews ship (assets/audio/previews/).
+assets/audio/*.wav
+scripts/__pycache__/
+*.pyc

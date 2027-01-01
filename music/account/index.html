@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your account — SEAUX9 Music</title>
+<meta name="description" content="Sign in to your SEAUX9 music account to stream your owned releases and download the MP3 masters.">
+<link rel="canonical" href="https://seaux9.art/music/account/">
+<meta name="theme-color" content="#1E2F23">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="/music/assets/favicon.png">
+<link rel="preload" href="/assets/fonts/WDXL-Latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/Kalam-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:site_name" content="SEAUX9">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Your account — SEAUX9 Music">
+<meta property="og:description" content="Sign in to your SEAUX9 music account to stream your owned releases and download the MP3 masters.">
+<meta property="og:url" content="https://seaux9.art/music/account/">
+<meta property="og:image" content="https://seaux9.art/assets/img/seaux9-logo-cream.png">
+<meta property="og:image:alt" content="SEAUX9 logo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your account — SEAUX9 Music">
+<meta name="twitter:description" content="Sign in to your SEAUX9 music account to stream your owned releases and download the MP3 masters.">
+<link rel="stylesheet" href="/music/assets/music.css?v=9970cc35d1">
+</head>
+<body data-page="account">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="/" aria-label="SEAUX9 home">
+      <img class="brand__mark" src="/assets/img/seaux9-logo-cream.png" alt="" width="64" height="63" decoding="async">
+      <span class="brand__word">SEAUX9</span>
+    </a>
+    <nav class="site-nav" aria-label="Music">
+      <a href="/music/">Catalog</a>
+      <a href="/music/account/" aria-current="page">Account</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="account">
+  <div class="wrap account-wrap">
+    <header class="account-intro">
+      <p class="meta-line">SEAUX9 <span class="dot" aria-hidden="true">&middot;</span> FAN ACCOUNT</p>
+      <h1 class="page-title">YOUR ACCOUNT</h1>
+      <p class="page-lede">Sign in with the email you use at checkout. We send a one-time link &mdash; no password to remember. Your owned releases, full tracks and MP3 downloads live here.</p>
+    </header>
+    <p class="status" id="account-notice" role="status" hidden><span data-status-text></span> <button class="link-btn" type="button" data-status-action hidden></button></p>
+    <p class="status account-loading" id="account-loading" role="status">Checking your account&hellip;</p>
+    <section class="account-panel" id="account-guest" aria-labelledby="account-signin-title" hidden>
+      <h2 class="section-title" id="account-signin-title">SIGN IN</h2>
+      <p class="account-help">New to the shelf? <a class="inline-link" href="/music/">Preview the catalog</a> first. You only pay on a release page.</p>
+      <form class="signin-form" data-signin-form>
+  <div class="field">
+    <label class="field__label" for="account-email">Email</label>
+    <input class="field__input" id="account-email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" required placeholder="you@example.com" aria-describedby="account-email-help">
+    <p class="field__help" id="account-email-help">We only use this address to send your sign-in link and match your purchases.</p>
+  </div>
+  <button class="btn btn--primary btn--block" type="submit" data-signin-submit>Email me a sign-in link</button>
+  <p class="status" data-signin-status role="status" aria-live="polite" hidden></p>
+  <p class="dev-link" data-signin-dev hidden></p>
+</form>
+    </section>
+    <section class="account-panel" id="account-member" aria-labelledby="account-library-title" hidden>
+      <div class="account-member__head">
+        <div>
+          <p class="meta-line">SIGNED IN</p>
+          <p class="account-email" id="account-member-email"></p>
+        </div>
+        <button class="btn btn--ghost btn--sm" id="signout-button" type="button">Sign out</button>
+      </div>
+      <div class="account-library" aria-labelledby="account-library-title">
+        <div class="account-library__head">
+          <h2 class="section-title" id="account-library-title">YOUR MASTERS</h2>
+        </div>
+        <div id="owned-list"></div>
+        <div class="empty" id="owned-empty" hidden>
+          <p class="empty__title">NOTHING OWNED YET</p>
+          <p class="empty__text">Previews are free. When a release feels right, buy it on its page and it unlocks here with full tracks and MP3 downloads.</p>
+          <a class="btn btn--primary" href="/music/">Browse the catalog</a>
+        </div>
+      </div>
+    </section>
+    <noscript><p class="status">The account page needs JavaScript to sign you in and list your downloads. You can <a class="inline-link" href="/music/">preview the catalog</a> without it.</p></noscript>
+  </div>
+</main>
+<footer class="site-foot">
+  <div class="wrap site-foot__in">
+    <div class="site-foot__brand">
+      <img src="/assets/img/seaux9-logo-cream.png" alt="" width="64" height="63" loading="lazy" decoding="async">
+      <p>
+        <span class="site-foot__name">SEAUX9</span>
+        <span class="site-foot__by">A PRML RECORDS artist</span>
+      </p>
+    </div>
+    <nav class="site-foot__nav" aria-label="Footer">
+      <a href="/music/">Catalog</a>
+      <a href="/music/account/">Account</a>
+      <a href="https://prmlrecords.com/privacypolicy.html" target="_blank" rel="noopener">Privacy</a>
+      <a href="https://prmlrecords.com/termsofservice.html" target="_blank" rel="noopener">Terms</a>
+      <a href="mailto:hello@seaux9.art">Support</a>
+      <a href="/">seaux9.art</a>
+    </nav>
+    <p class="site-foot__legal">&copy; 2027 SEAUX9 &middot; Direct from the artist</p>
+  </div>
+</footer>
+<script src="/music/assets/catalog.js?v=c5e6c5d0c3" defer></script>
+<script src="/music/assets/music.js?v=7b24ad7062" defer></script>
+</body>
+</html>

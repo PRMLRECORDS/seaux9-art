@@ -10,6 +10,7 @@
     (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   const set = (id, fn) => { const el = document.getElementById(id); if (el) fn(el); };
+  const externalAttrs = (url) => (/^https?:\/\//i.test(url) ? ' target="_blank" rel="noopener"' : '');
 
   function render(data) {
     // ── releases: BUY buttons first, stream second ──
@@ -19,8 +20,10 @@
     };
     set('releases', (el) => {
       el.innerHTML = data.releases.map((r) => {
-        const buys = Object.entries(r.buy || {}).map(([fmt, sku]) =>
-          `<a class="rel-buy" href="${esc(buyUrl(sku))}" target="_blank" rel="noopener">Buy ${esc(fmt.toUpperCase())}</a>`).join('');
+        const buys = Object.entries(r.buy || {}).map(([fmt, sku]) => {
+          const url = buyUrl(sku);
+          return `<a class="rel-buy" href="${esc(url)}"${externalAttrs(url)}>Buy ${esc(fmt.toUpperCase())}</a>`;
+        }).join('');
         const streams = Object.entries(r.links || {}).map(([name, url]) =>
           `<a class="rel-stream" href="${esc(url)}" target="_blank" rel="noopener">${esc(name[0].toUpperCase() + name.slice(1))} ↗</a>`).join('');
         return `
@@ -56,7 +59,7 @@
         <div class="product-row">
           <span class="product-price">${esc(p.price)}</span>
           ${p.url
-            ? `<a class="product-buy" href="${esc(p.url)}" target="_blank" rel="noopener">BUY →</a>`
+            ? `<a class="product-buy" href="${esc(p.url)}"${externalAttrs(p.url)}>${/^https?:\/\//i.test(p.url) ? 'BUY →' : 'PREVIEW &amp; OWN →'}</a>`
             : `<span class="product-buy soon">SOON</span>`}
         </div>
       </article>`;

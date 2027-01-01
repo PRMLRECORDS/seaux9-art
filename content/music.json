@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "updated": "2027-01-01",
+  "tenant": "seaux9",
+  "tenantId": "seaux9",
+  "siteUrl": "https://seaux9.art",
+  "artist": {
+    "name": "SEAUX9",
+    "collective": "SEAUX 9 & THE DIVINE SOUND",
+    "tagline": "The frequency stays with the family.",
+    "logo": "/assets/img/seaux9-logo-cream.png",
+    "logoLime": "/assets/img/seaux9-logo-lime.png",
+    "logoForest": "/assets/img/seaux9-logo-forest.png"
+  },
+  "currency": "USD",
+  "prompt": "Would you like to listen?",
+  "promptNote": "The wrap comes off after checkout. Preview any track first, then own the masters.",
+  "purchaseNote": "Secure checkout by Stripe. Every track unlocks on this site the moment payment clears.",
+  "deliveryNote": "No app. No subscription. Full-track streaming and MP3 downloads live in your account on seaux9.art.",
+  "checkoutNote": "Secure checkout by Stripe. Digital delivery, no shipping.",
+  "pricingPolicy": {
+    "digitalSingleCents": 222,
+    "digitalAlbumCents": 999,
+    "newReleaseWindowMonths": 9,
+    "newReleaseMode": "pwyw",
+    "note": "Digital singles are $2.22 and digital albums/EPs are $9.99. Releases out for less than about 9 months can use pay-what-you-want; set pricingMode to pwyw and fill minCents/suggestedCents/maxCents."
+  },
+  "stripe": {
+    "accountId": "acct_1IJPNBIEvKUNtDqe",
+    "webhookMode": "forwarded-from-prml-checkout",
+    "websiteUnlock": "music.full"
+  },
+  "releases": [
+    {
+      "id": "feeled-notez-vol-2",
+      "slug": "feeled-notez-vol-2",
+      "title": "FEELED NOTEZ, VOL. 2",
+      "displayTitle": "FEELED NOTEZ, VOL. 2",
+      "artist": "SEAUX9",
+      "type": "Album",
+      "typeLabel": "ALBUM",
+      "year": "2023",
+      "trackCount": 7,
+      "durationSec": 1393,
+      "editionNote": "Seven-master direct edition",
+      "story": "Out of the forest and into the water — the warrior child embarks on a journey through a sea of mystery. Love, transformation, introspection. Seven masters, sealed and direct from the artist.",
+      "shortStory": "A seven-master direct edition of the journey through the sea of mystery.",
+      "cover": "/assets/img/products/fn2-cover.jpg",
+      "coverAlt": "FEELED NOTEZ, VOL. 2 cover art by Divine Pansy Art — a robed figure on a red-orange moonlit sea",
+      "theme": "lime",
+      "accent": "#9EE326",
+      "pricingMode": "fixed",
+      "priceCents": 999,
+      "minCents": 700,
+      "suggestedCents": 1500,
+      "maxCents": 15000,
+      "priceLabel": "$9.99",
+      "priceNote": "Digital album · seven tracks",
+      "stripeProductId": "",
+      "stripePriceId": "",
+      "websiteUnlock": "music.full",
+      "featured": true,
+      "tracks": [
+        {
+          "id": "introduction",
+          "title": "INTRODUCTION TO FEELED NOTEZ, Vol. 2",
+          "durationSec": 83,
+          "filename": "01-introduction.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/01-introduction.mp3",
+          "audioKey": "feeled-notez-vol-2/01-introduction.mp3"
+        },
+        {
+          "id": "intro-p2",
+          "title": "INTRO P2",
+          "durationSec": 154,
+          "filename": "02-intro-p2.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/02-intro-p2.mp3",
+          "audioKey": "feeled-notez-vol-2/02-intro-p2.mp3"
+        },
+        {
+          "id": "9ffirmed",
+          "title": "9FFIRMED",
+          "durationSec": 64,
+          "filename": "03-9ffirmed.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/03-9ffirmed.mp3",
+          "audioKey": "feeled-notez-vol-2/03-9ffirmed.mp3"
+        },
+        {
+          "id": "divine-timing",
+          "title": "DIVINE TIMING",
+          "durationSec": 253,
+          "filename": "04-divine-timing.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/04-divine-timing.mp3",
+          "audioKey": "feeled-notez-vol-2/04-divine-timing.mp3"
+        },
+        {
+          "id": "the-lingo",
+          "title": "THE LINGO",
+          "durationSec": 228,
+          "filename": "05-the-lingo.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/05-the-lingo.mp3",
+          "audioKey": "feeled-notez-vol-2/05-the-lingo.mp3"
+        },
+        {
+          "id": "pushing-through",
+          "title": "PUSHING THROUGH",
+          "durationSec": 327,
+          "filename": "06-pushing-through.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/06-pushing-through.mp3",
+          "audioKey": "feeled-notez-vol-2/06-pushing-through.mp3"
+        },
+        {
+          "id": "wingman-no-run-no",
+          "title": "WINGMAN NO RUN NO",
+          "durationSec": 284,
+          "filename": "07-wingman-no-run-no.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/07-wingman-no-run-no.mp3",
+          "audioKey": "feeled-notez-vol-2/07-wingman-no-run-no.mp3"
+        }
+      ]
+    },
+    {
+      "id": "tanbou-digital",
+      "slug": "tanbou-digital",
+      "title": "TANBOU DIGITAL",
+      "displayTitle": "TANBOU DIGITAL",
+      "artist": "SEAUX9",
+      "type": "Album",
+      "typeLabel": "ALBUM",
+      "year": "2024",
+      "trackCount": 4,
+      "durationSec": 931,
+      "editionNote": "Four-master direct edition",
+      "story": "The drum goes digital. Ayiti's heartbeat, rewired for the future. Four masters from the Tanbou Digital era, unlocked direct from the artist.",
+      "shortStory": "Ayiti's heartbeat, rewired for the future. Four masters direct from the artist.",
+      "cover": "/assets/img/products/tanbou-cover.jpg",
+      "coverAlt": "TANBOU DIGITAL cover art — a mirrored figure in blue against a glowing PRML neon street",
+      "theme": "teal",
+      "accent": "#00A9A5",
+      "pricingMode": "fixed",
+      "priceCents": 999,
+      "minCents": 500,
+      "suggestedCents": 1200,
+      "maxCents": 12000,
+      "priceLabel": "$9.99",
+      "priceNote": "Digital album · four tracks",
+      "stripeProductId": "",
+      "stripePriceId": "",
+      "websiteUnlock": "music.full",
+      "featured": false,
+      "tracks": [
+        {
+          "id": "shinigami",
+          "title": "SHINIGAMI",
+          "durationSec": 167,
+          "filename": "01-shinigami.mp3",
+          "preview": "/assets/audio/previews/tanbou-digital/01-shinigami.mp3",
+          "audioKey": "tanbou-digital/01-shinigami.mp3"
+        },
+        {
+          "id": "evergreen",
+          "title": "EVERGREEN",
+          "durationSec": 230,
+          "filename": "02-evergreen.mp3",
+          "preview": "/assets/audio/previews/tanbou-digital/02-evergreen.mp3",
+          "audioKey": "tanbou-digital/02-evergreen.mp3"
+        },
+        {
+          "id": "onyx",
+          "title": "ONYX",
+          "durationSec": 383,
+          "filename": "03-onyx.mp3",
+          "preview": "/assets/audio/previews/tanbou-digital/03-onyx.mp3",
+          "audioKey": "tanbou-digital/03-onyx.mp3"
+        },
+        {
+          "id": "aye-danse",
+          "title": "AYE DANSE",
+          "durationSec": 151,
+          "filename": "04-aye-danse.mp3",
+          "preview": "/assets/audio/previews/tanbou-digital/04-aye-danse.mp3",
+          "audioKey": "tanbou-digital/04-aye-danse.mp3"
+        }
+      ]
+    },
+    {
+      "id": "divine-timing",
+      "slug": "divine-timing",
+      "title": "DIVINE TIMING",
+      "displayTitle": "DIVINE TIMING",
+      "artist": "SEAUX9",
+      "type": "Single",
+      "typeLabel": "SINGLE",
+      "year": "2022",
+      "trackCount": 1,
+      "durationSec": 253,
+      "editionNote": "NFT Promo Release · direct edition",
+      "story": "The single that opened the portal. One track, one timing, one frequency — unlocked direct from the artist.",
+      "shortStory": "One track, one timing, one frequency.",
+      "cover": "/assets/img/products/divine-timing-cover.jpg",
+      "coverAlt": "Divine Timing (NFT Promo Release) single cover art",
+      "theme": "light",
+      "accent": "#C6F174",
+      "pricingMode": "fixed",
+      "priceCents": 222,
+      "minCents": 100,
+      "suggestedCents": 300,
+      "maxCents": 5000,
+      "priceLabel": "$2.22",
+      "priceNote": "Digital single · one track",
+      "stripeProductId": "",
+      "stripePriceId": "",
+      "websiteUnlock": "music.full",
+      "featured": false,
+      "tracks": [
+        {
+          "id": "divine-timing",
+          "title": "DIVINE TIMING (NFT PROMO RELEASE)",
+          "durationSec": 253,
+          "filename": "divine-timing.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/04-divine-timing.mp3",
+          "audioKey": "feeled-notez-vol-2/04-divine-timing.mp3"
+        }
+      ]
+    }
+  ]
+}

@@ -96,10 +96,10 @@ window.SEAUX9_DATA = {
       {
         "id": "fn2-digital",
         "name": "FEELED NOTEZ VOL. 2 — DIGITAL",
-        "format": "MP3 Download",
-        "price": "$22.22",
-        "url": "https://buy.stripe.com/fZu3cweXj4to4n4fnc1ZS1d",
-        "note": "Instant + BTS graphics & lyric videos",
+        "format": "Direct download",
+        "price": "$9.99",
+        "url": "music/feeled-notez-vol-2/",
+        "note": "Preview every track · full MP3s · no app",
         "img": "assets/img/products/fn2-cover.jpg"
       },
       {
@@ -114,11 +114,20 @@ window.SEAUX9_DATA = {
       {
         "id": "tbd-digital",
         "name": "TANBOU DIGITAL — DIGITAL",
-        "format": "MP3 Download",
-        "price": "$9.00",
-        "url": "https://buy.stripe.com/3cIeVeg1nbVQ3j0b6W1ZS1f",
-        "note": "Instant access",
+        "format": "Direct download",
+        "price": "$9.99",
+        "url": "music/tanbou-digital/",
+        "note": "Preview every track · full MP3s · no app",
         "img": "assets/img/products/tanbou-cover.jpg"
+      },
+      {
+        "id": "divine-timing-digital",
+        "name": "DIVINE TIMING — SINGLE",
+        "format": "Digital single",
+        "price": "$2.22",
+        "url": "music/divine-timing/",
+        "note": "One track · full MP3 · no app",
+        "img": "assets/img/products/divine-timing-cover.jpg"
       },
       {
         "id": "fnx-cd",
