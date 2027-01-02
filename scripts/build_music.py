@@ -23,6 +23,7 @@ Verify the checked-in output is current without writing:
 from __future__ import annotations
 
 import argparse
+import datetime
 import hashlib
 import html
 import json
@@ -78,6 +79,17 @@ def fmt_duration(seconds) -> str:
     if hours:
         return f"{hours}:{minutes:02d}:{sec:02d}"
     return f"{minutes}:{sec:02d}"
+
+
+def fmt_date(value) -> str:
+    """'2023-12-15' -> 'December 15, 2023' (empty string when absent)."""
+    if not value:
+        return ""
+    try:
+        parsed = datetime.date.fromisoformat(str(value))
+    except ValueError:
+        return str(value)
+    return f"{parsed.strftime('%B')} {parsed.day}, {parsed.year}"
 
 
 def sha10(text: str) -> str:
@@ -304,6 +316,7 @@ def enrich(data: dict) -> tuple[list[dict], dict, list[dict]]:
                     "indexLabel": f"{i:02d}",
                     "filename": t.get("filename", ""),
                     "preview": t["preview"],
+                    "isrc": t.get("isrc", ""),
                 }
             )
         n = len(tracks)
@@ -630,15 +643,24 @@ def release_jsonld(r: dict) -> str:
         "@type": "MusicAlbum",
         "name": r["title"],
         "byArtist": {"@type": "MusicGroup", "name": r["artistName"]},
-        "datePublished": r["year"],
+        "datePublished": r.get("releaseDate") or r["year"],
+        "albumReleaseType": "SingleRelease" if r.get("type") == "Single" else "AlbumRelease",
+        "recordLabel": {"@type": "Organization", "name": r.get("label") or "PRML RECORDS"},
         "numTracks": len(r["tracks"]),
         "image": r["coverAbs"],
         "url": r["urlAbs"],
         "track": [
-            {"@type": "MusicRecording", "name": t["title"], "duration": iso(t["durationSec"])}
+            {
+                "@type": "MusicRecording",
+                "name": t["title"],
+                "duration": iso(t["durationSec"]),
+                **({"isrcCode": t["isrc"]} if t.get("isrc") else {}),
+            }
             for t in r["tracks"]
         ],
     }
+    if r.get("upc"):
+        obj["gtin12"] = r["upc"]
     return json.dumps(obj, ensure_ascii=False, indent=1).replace("</", "<\\/")
 
 
@@ -690,6 +712,43 @@ def release_page(r: dict, data: dict, assets: dict, year: str) -> str:
         </li>'''
         for t in r["tracks"]
     )
+
+    release_meta_parts = []
+    if r.get("label"):
+        release_meta_parts.append(esc(r["label"]))
+    release_date_label = fmt_date(r.get("releaseDate"))
+    upload_date_label = fmt_date(r.get("uploadDate"))
+    if release_date_label:
+        release_meta_parts.append(f"Released {esc(release_date_label)}")
+    if r.get("upc"):
+        release_meta_parts.append(f"UPC {esc(r['upc'])}")
+    release_meta = " &middot; ".join(release_meta_parts)
+
+    catalog_meta_rows = []
+    for label_text, value in (
+        ("Label", r.get("label")),
+        ("Released", release_date_label),
+        ("Uploaded", upload_date_label),
+        ("UPC", r.get("upc")),
+    ):
+        if value:
+            catalog_meta_rows.append(
+                f"<div><dt>{esc(label_text)}</dt><dd>{esc(value)}</dd></div>"
+            )
+    isrc_rows = "\n".join(
+        f'<li><span>{esc(t["indexLabel"])} &middot; {esc(t["title"])}</span><code>{esc(t["isrc"])}</code></li>'
+        for t in r["tracks"]
+        if t.get("isrc")
+    )
+    catalog_details = ""
+    if catalog_meta_rows or isrc_rows:
+        catalog_details = (
+            '<details class="release-catalog">\n'
+            '  <summary>Catalog data</summary>\n'
+            f'  <dl class="catalog-data">{"".join(catalog_meta_rows)}</dl>\n'
+            + (f'  <ul class="catalog-isrcs">{isrc_rows}</ul>\n' if isrc_rows else "")
+            + "</details>"
+        )
 
     body = f'''<!DOCTYPE html>
 <html lang="en">
@@ -746,6 +805,7 @@ def release_page(r: dict, data: dict, assets: dict, year: str) -> str:
           <dt>Price</dt>
           <dd>{esc(r["priceLabel"])} &mdash; {esc(r["priceNote"])}. {esc(r["purchaseNote"])}</dd>
         </div>
+        {f'<div class="notes__row"><dt>Release</dt><dd>{release_meta}</dd></div>' if release_meta else ''}
         <div class="notes__row">
           <dt>Yours to keep</dt>
           <dd>{esc(data.get("deliveryNote", ""))}</dd>
@@ -755,6 +815,7 @@ def release_page(r: dict, data: dict, assets: dict, year: str) -> str:
           <dd>{esc(data.get("checkoutNote", ""))}</dd>
         </div>
       </dl>
+      {catalog_details}
     </section>
   </div>
 </main>

@@ -22,7 +22,7 @@ window.SEAUX9_DATA = {
     {
       "id": "tanbou-digital",
       "title": "TANBOU DIGITAL",
-      "year": "2024",
+      "year": "2021",
       "type": "Album",
       "color": "turquoise",
       "story": "The drum goes digital. Ayiti's heartbeat, rewired for the future.",

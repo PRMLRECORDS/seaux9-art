@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "tenant": "seaux9",
   "tenantId": "seaux9",
   "siteUrl": "https://seaux9.art",
@@ -40,11 +40,11 @@
       "type": "Album",
       "typeLabel": "ALBUM",
       "year": "2023",
-      "trackCount": 7,
-      "durationSec": 1393,
-      "editionNote": "Seven-master direct edition",
-      "story": "Out of the forest and into the water — the warrior child embarks on a journey through a sea of mystery. Love, transformation, introspection. Seven masters, sealed and direct from the artist.",
-      "shortStory": "A seven-master direct edition of the journey through the sea of mystery.",
+      "trackCount": 12,
+      "durationSec": 2642,
+      "editionNote": "Twelve-master album",
+      "story": "Out of the forest and into the water — the warrior child embarks on a journey through a sea of mystery. Love, transformation, introspection. All twelve masters, sealed and direct from the artist.",
+      "shortStory": "The full twelve-master journey through the sea of mystery.",
       "cover": "/assets/img/products/fn2-cover.jpg",
       "coverAlt": "FEELED NOTEZ, VOL. 2 cover art by Divine Pansy Art — a robed figure on a red-orange moonlit sea",
       "theme": "lime",
@@ -55,7 +55,7 @@
       "suggestedCents": 1500,
       "maxCents": 15000,
       "priceLabel": "$9.99",
-      "priceNote": "Digital album · seven tracks",
+      "priceNote": "Digital album · twelve tracks",
       "stripeProductId": "prod_VuzpSuPabG6rkr",
       "stripePriceId": "price_1Ut9prIEvKUNtDqeQbszDY0b",
       "websiteUnlock": "music.full",
@@ -67,7 +67,8 @@
           "durationSec": 83,
           "filename": "01-introduction.mp3",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/01-introduction.mp3",
-          "audioKey": "feeled-notez-vol-2/01-introduction.mp3"
+          "audioKey": "feeled-notez-vol-2/01-introduction.mp3",
+          "isrc": "QZWFM2383904"
         },
         {
           "id": "intro-p2",
@@ -75,7 +76,8 @@
           "durationSec": 154,
           "filename": "02-intro-p2.mp3",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/02-intro-p2.mp3",
-          "audioKey": "feeled-notez-vol-2/02-intro-p2.mp3"
+          "audioKey": "feeled-notez-vol-2/02-intro-p2.mp3",
+          "isrc": "QZWFM2383905"
         },
         {
           "id": "9ffirmed",
@@ -83,7 +85,8 @@
           "durationSec": 64,
           "filename": "03-9ffirmed.mp3",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/03-9ffirmed.mp3",
-          "audioKey": "feeled-notez-vol-2/03-9ffirmed.mp3"
+          "audioKey": "feeled-notez-vol-2/03-9ffirmed.mp3",
+          "isrc": "QZWFM2383906"
         },
         {
           "id": "divine-timing",
@@ -91,7 +94,8 @@
           "durationSec": 253,
           "filename": "04-divine-timing.mp3",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/04-divine-timing.mp3",
-          "audioKey": "feeled-notez-vol-2/04-divine-timing.mp3"
+          "audioKey": "feeled-notez-vol-2/04-divine-timing.mp3",
+          "isrc": "QZWFM2383907"
         },
         {
           "id": "the-lingo",
@@ -99,7 +103,8 @@
           "durationSec": 228,
           "filename": "05-the-lingo.mp3",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/05-the-lingo.mp3",
-          "audioKey": "feeled-notez-vol-2/05-the-lingo.mp3"
+          "audioKey": "feeled-notez-vol-2/05-the-lingo.mp3",
+          "isrc": "QZWFM2383908"
         },
         {
           "id": "pushing-through",
@@ -107,7 +112,8 @@
           "durationSec": 327,
           "filename": "06-pushing-through.mp3",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/06-pushing-through.mp3",
-          "audioKey": "feeled-notez-vol-2/06-pushing-through.mp3"
+          "audioKey": "feeled-notez-vol-2/06-pushing-through.mp3",
+          "isrc": "QZWFM2383909"
         },
         {
           "id": "wingman-no-run-no",
@@ -115,9 +121,59 @@
           "durationSec": 284,
           "filename": "07-wingman-no-run-no.mp3",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/07-wingman-no-run-no.mp3",
-          "audioKey": "feeled-notez-vol-2/07-wingman-no-run-no.mp3"
+          "audioKey": "feeled-notez-vol-2/07-wingman-no-run-no.mp3",
+          "isrc": "QZWFM2383910"
+        },
+        {
+          "id": "9efined-mood",
+          "title": "9EFINED MOOD",
+          "durationSec": 138,
+          "filename": "08-9efined-mood.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/08-9efined-mood.mp3",
+          "audioKey": "feeled-notez-vol-2/08-9efined-mood.mp3",
+          "isrc": "QZWFM2383911"
+        },
+        {
+          "id": "seauxs-mood",
+          "title": "SEAUXS MOOD",
+          "durationSec": 306,
+          "filename": "09-seauxs-mood.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/09-seauxs-mood.mp3",
+          "audioKey": "feeled-notez-vol-2/09-seauxs-mood.mp3",
+          "isrc": "QZWFM2383912"
+        },
+        {
+          "id": "unstoppable",
+          "title": "UNSTOPPABLE",
+          "durationSec": 223,
+          "filename": "10-unstoppable.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/10-unstoppable.mp3",
+          "audioKey": "feeled-notez-vol-2/10-unstoppable.mp3",
+          "isrc": "QZWFM2383913"
+        },
+        {
+          "id": "feeled-out",
+          "title": "FEELED OUT",
+          "durationSec": 242,
+          "filename": "11-feeled-out.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/11-feeled-out.mp3",
+          "audioKey": "feeled-notez-vol-2/11-feeled-out.mp3",
+          "isrc": "QZWFM2383914"
+        },
+        {
+          "id": "divine-timing-live",
+          "title": "Divine Timing Live",
+          "durationSec": 340,
+          "filename": "12-divine-timing-live.mp3",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/12-divine-timing-live.mp3",
+          "audioKey": "feeled-notez-vol-2/12-divine-timing-live.mp3",
+          "isrc": "QZWFM2383915"
         }
-      ]
+      ],
+      "label": "PRML RECORDS",
+      "releaseDate": "2023-12-15",
+      "uploadDate": "2023-12-14",
+      "upc": "019805749045"
     },
     {
       "id": "tanbou-digital",
@@ -127,12 +183,12 @@
       "artist": "SEAUX9",
       "type": "Album",
       "typeLabel": "ALBUM",
-      "year": "2024",
-      "trackCount": 4,
-      "durationSec": 931,
-      "editionNote": "Four-master direct edition",
-      "story": "The drum goes digital. Ayiti's heartbeat, rewired for the future. Four masters from the Tanbou Digital era, unlocked direct from the artist.",
-      "shortStory": "Ayiti's heartbeat, rewired for the future. Four masters direct from the artist.",
+      "year": "2021",
+      "trackCount": 5,
+      "durationSec": 1153,
+      "editionNote": "Five-master album",
+      "story": "The drum goes digital. Ayiti's heartbeat, rewired for the future. Five masters from the Tanbou Digital era, unlocked direct from the artist.",
+      "shortStory": "Ayiti's heartbeat, rewired for the future. Five masters direct from the artist.",
       "cover": "/assets/img/products/tanbou-cover.jpg",
       "coverAlt": "TANBOU DIGITAL cover art — a mirrored figure in blue against a glowing PRML neon street",
       "theme": "teal",
@@ -143,7 +199,7 @@
       "suggestedCents": 1200,
       "maxCents": 12000,
       "priceLabel": "$9.99",
-      "priceNote": "Digital album · four tracks",
+      "priceNote": "Digital album · five tracks",
       "stripeProductId": "prod_VuzpUxPCn25ZN3",
       "stripePriceId": "price_1Ut9prIEvKUNtDqeNHkyhxLb",
       "websiteUnlock": "music.full",
@@ -155,7 +211,8 @@
           "durationSec": 167,
           "filename": "01-shinigami.mp3",
           "preview": "/assets/audio/previews/tanbou-digital/01-shinigami.mp3",
-          "audioKey": "tanbou-digital/01-shinigami.mp3"
+          "audioKey": "tanbou-digital/01-shinigami.mp3",
+          "isrc": "QZFYY2146965"
         },
         {
           "id": "evergreen",
@@ -163,7 +220,8 @@
           "durationSec": 230,
           "filename": "02-evergreen.mp3",
           "preview": "/assets/audio/previews/tanbou-digital/02-evergreen.mp3",
-          "audioKey": "tanbou-digital/02-evergreen.mp3"
+          "audioKey": "tanbou-digital/02-evergreen.mp3",
+          "isrc": "QZFYY2146966"
         },
         {
           "id": "onyx",
@@ -171,7 +229,8 @@
           "durationSec": 383,
           "filename": "03-onyx.mp3",
           "preview": "/assets/audio/previews/tanbou-digital/03-onyx.mp3",
-          "audioKey": "tanbou-digital/03-onyx.mp3"
+          "audioKey": "tanbou-digital/03-onyx.mp3",
+          "isrc": "QZFYY2146967"
         },
         {
           "id": "aye-danse",
@@ -179,9 +238,23 @@
           "durationSec": 151,
           "filename": "04-aye-danse.mp3",
           "preview": "/assets/audio/previews/tanbou-digital/04-aye-danse.mp3",
-          "audioKey": "tanbou-digital/04-aye-danse.mp3"
+          "audioKey": "tanbou-digital/04-aye-danse.mp3",
+          "isrc": "QZFYY2146968"
+        },
+        {
+          "id": "king-dessalines",
+          "title": "KING DESSALINES",
+          "durationSec": 222,
+          "filename": "05-king-dessalines.mp3",
+          "preview": "/assets/audio/previews/tanbou-digital/05-king-dessalines.mp3",
+          "audioKey": "tanbou-digital/05-king-dessalines.mp3",
+          "isrc": "QZFYY2146969"
         }
-      ]
+      ],
+      "label": "PRML RECORDS",
+      "releaseDate": "2021-01-21",
+      "uploadDate": "2021-01-15",
+      "upc": "195937982595"
     },
     {
       "id": "divine-timing",
@@ -219,9 +292,12 @@
           "durationSec": 253,
           "filename": "divine-timing.mp3",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/04-divine-timing.mp3",
-          "audioKey": "feeled-notez-vol-2/04-divine-timing.mp3"
+          "audioKey": "feeled-notez-vol-2/04-divine-timing.mp3",
+          "isrc": "QZWFM2383907"
         }
-      ]
+      ],
+      "label": "PRML RECORDS",
+      "releaseDate": "2022-10-27"
     }
   ]
 }

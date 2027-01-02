@@ -2,7 +2,7 @@
 // Do not edit by hand. Edit content/music.json, then run the build.
 window.SEAUX9_MUSIC = {
   "version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "currency": "USD",
   "siteUrl": "https://seaux9.art",
   "artist": {
@@ -25,18 +25,18 @@ window.SEAUX9_MUSIC = {
       "type": "Album",
       "typeLabel": "ALBUM",
       "year": "2023",
-      "trackCount": 7,
-      "trackCountLabel": "SEVEN TRACKS",
-      "durationSec": 1393,
-      "editionNote": "Seven-master direct edition",
-      "story": "Out of the forest and into the water — the warrior child embarks on a journey through a sea of mystery. Love, transformation, introspection. Seven masters, sealed and direct from the artist.",
-      "shortStory": "A seven-master direct edition of the journey through the sea of mystery.",
+      "trackCount": 12,
+      "trackCountLabel": "TWELVE TRACKS",
+      "durationSec": 2642,
+      "editionNote": "Twelve-master album",
+      "story": "Out of the forest and into the water — the warrior child embarks on a journey through a sea of mystery. Love, transformation, introspection. All twelve masters, sealed and direct from the artist.",
+      "shortStory": "The full twelve-master journey through the sea of mystery.",
       "cover": "/assets/img/products/fn2-cover.jpg",
       "coverAlt": "FEELED NOTEZ, VOL. 2 cover art by Divine Pansy Art — a robed figure on a red-orange moonlit sea",
       "pricingMode": "fixed",
       "priceCents": 999,
       "priceLabel": "$9.99",
-      "priceNote": "Digital album · seven tracks",
+      "priceNote": "Digital album · twelve tracks",
       "promptNote": "The wrap comes off after checkout. Preview any track first, then own the masters.",
       "purchaseNote": "Secure checkout by Stripe. Every track unlocks on this site the moment payment clears.",
       "featured": true,
@@ -97,6 +97,46 @@ window.SEAUX9_MUSIC = {
           "durationLabel": "4:44",
           "indexLabel": "07",
           "preview": "/assets/audio/previews/feeled-notez-vol-2/07-wingman-no-run-no.mp3"
+        },
+        {
+          "id": "9efined-mood",
+          "title": "9EFINED MOOD",
+          "durationSec": 138,
+          "durationLabel": "2:18",
+          "indexLabel": "08",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/08-9efined-mood.mp3"
+        },
+        {
+          "id": "seauxs-mood",
+          "title": "SEAUXS MOOD",
+          "durationSec": 306,
+          "durationLabel": "5:06",
+          "indexLabel": "09",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/09-seauxs-mood.mp3"
+        },
+        {
+          "id": "unstoppable",
+          "title": "UNSTOPPABLE",
+          "durationSec": 223,
+          "durationLabel": "3:43",
+          "indexLabel": "10",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/10-unstoppable.mp3"
+        },
+        {
+          "id": "feeled-out",
+          "title": "FEELED OUT",
+          "durationSec": 242,
+          "durationLabel": "4:02",
+          "indexLabel": "11",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/11-feeled-out.mp3"
+        },
+        {
+          "id": "divine-timing-live",
+          "title": "Divine Timing Live",
+          "durationSec": 340,
+          "durationLabel": "5:40",
+          "indexLabel": "12",
+          "preview": "/assets/audio/previews/feeled-notez-vol-2/12-divine-timing-live.mp3"
         }
       ]
     },
@@ -108,19 +148,19 @@ window.SEAUX9_MUSIC = {
       "artistName": "SEAUX9",
       "type": "Album",
       "typeLabel": "ALBUM",
-      "year": "2024",
-      "trackCount": 4,
-      "trackCountLabel": "FOUR TRACKS",
-      "durationSec": 931,
-      "editionNote": "Four-master direct edition",
-      "story": "The drum goes digital. Ayiti's heartbeat, rewired for the future. Four masters from the Tanbou Digital era, unlocked direct from the artist.",
-      "shortStory": "Ayiti's heartbeat, rewired for the future. Four masters direct from the artist.",
+      "year": "2021",
+      "trackCount": 5,
+      "trackCountLabel": "FIVE TRACKS",
+      "durationSec": 1153,
+      "editionNote": "Five-master album",
+      "story": "The drum goes digital. Ayiti's heartbeat, rewired for the future. Five masters from the Tanbou Digital era, unlocked direct from the artist.",
+      "shortStory": "Ayiti's heartbeat, rewired for the future. Five masters direct from the artist.",
       "cover": "/assets/img/products/tanbou-cover.jpg",
       "coverAlt": "TANBOU DIGITAL cover art — a mirrored figure in blue against a glowing PRML neon street",
       "pricingMode": "fixed",
       "priceCents": 999,
       "priceLabel": "$9.99",
-      "priceNote": "Digital album · four tracks",
+      "priceNote": "Digital album · five tracks",
       "promptNote": "The wrap comes off after checkout. Preview any track first, then own the masters.",
       "purchaseNote": "Secure checkout by Stripe. Every track unlocks on this site the moment payment clears.",
       "featured": false,
@@ -157,6 +197,14 @@ window.SEAUX9_MUSIC = {
           "durationLabel": "2:31",
           "indexLabel": "04",
           "preview": "/assets/audio/previews/tanbou-digital/04-aye-danse.mp3"
+        },
+        {
+          "id": "king-dessalines",
+          "title": "KING DESSALINES",
+          "durationSec": 222,
+          "durationLabel": "3:42",
+          "indexLabel": "05",
+          "preview": "/assets/audio/previews/tanbou-digital/05-king-dessalines.mp3"
         }
       ]
     },

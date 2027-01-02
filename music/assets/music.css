@@ -723,6 +723,66 @@ a { color: var(--light); }
 }
 .notes__row dd { font-size: 1rem; line-height: 1.58; color: var(--text-soft); }
 
+/* Catalog / rights data (collapsed, progressive disclosure). */
+.release-catalog {
+  grid-column: 2;
+  margin-top: 18px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+.release-catalog summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--light);
+}
+.release-catalog summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.catalog-data {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 20px;
+  margin: 8px 0 0;
+}
+.catalog-data div { display: flex; flex-wrap: wrap; gap: 2px 8px; }
+.catalog-data dt {
+  font-family: var(--font-display);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.catalog-data dd { color: var(--text-soft); overflow-wrap: anywhere; }
+.catalog-isrcs {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 2px;
+}
+.catalog-isrcs li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 5px 0;
+  border-bottom: 1px solid var(--rule-soft);
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+.catalog-isrcs code {
+  flex: none;
+  font-family: var(--font-body);
+  color: var(--text-muted);
+  letter-spacing: 0.02em;
+}
+
 /* ── Catalog page ───────────────────────────────────────────────────────── */
 .catalog-intro { max-width: 760px; padding-block: clamp(18px, 3vh, 34px) clamp(14px, 2.4vh, 24px); }
 .catalog-title {
@@ -1316,6 +1376,7 @@ dialog[open]::backdrop { animation: backdrop-in 0.2s ease-out; }
   .featured-info { max-width: 620px; }
   .release-back,
   .release-notes { grid-template-columns: minmax(0, 1fr); gap: 22px; }
+  .release-catalog { grid-column: 1; }
   .release-back__head .section-note,
   .release-notes__head .section-note { max-width: 56ch; }
   .shelf-stage { margin-inline: auto; }
