@@ -64,26 +64,31 @@ and MP3 downloads. No app is required.
   **$9.99**. Releases out for less than about nine months can use
   pay-what-you-want: set `"pricingMode": "pwyw"` and fill
   `minCents` / `suggestedCents` / `maxCents`.
-- Current releases are fixed price: FEELED NOTEZ, VOL. 2 ($9.99, seven-master
-  direct edition), TANBOU DIGITAL ($9.99, four-master direct edition), DIVINE
-  TIMING ($2.22, single). The direct editions include the masters currently in
-  the 9Vault; FIELD NXTEZ remains on `/listen/` and the legacy store until its
-  masters are added.
-- Public previews live in `assets/audio/previews/` (committed, about 5 MB). Full
+- Current releases are fixed price: FEELED NOTEZ, VOL. 2 ($9.99, all 12 tracks),
+  TANBOU DIGITAL ($9.99, all 5 tracks), DIVINE TIMING ($2.22, single). Release
+  pages and JSON-LD carry the DistroKid metadata: label PRML RECORDS, release
+  dates (2023-12-15 FEELED, 2021-01-21 TANBOU, 2022-10-27 DIVINE), UPCs
+  `019805749045` and `195937982595`, and per-track ISRCs
+  (`QZWFM2383904`–`QZWFM2383915`, `QZFYY2146965`–`QZFYY2146969`). FIELD NXTEZ
+  remains on `/listen/` and the legacy store until its masters are added.
+- Public previews live in `assets/audio/previews/` (committed, about 8 MB). Full
   MP3s live in `.tmp/seaux9-music/full/` locally and in the private
-  `seaux9-music` KV namespace; they are never committed or served publicly.
-  `assets/audio/*.wav` raw masters are gitignored.
+  `seaux9-music` KV namespace (17 masters); they are never committed or served
+  publicly. `assets/audio/*.wav` raw masters are gitignored.
 - API: `/api/seaux9/music/*` on the existing `seaux9-dashboard` Worker (own
   `seaux9_music` fan cookie and `SEAUX9_MUSIC_KV`). Checkout creates a Stripe
   customer + Checkout Session using a fixed or customer-chooses-price Price.
   A paid Checkout webhook is forwarded from `prml-checkout` to
   `https://seaux9.art/api/seaux9/music/webhook`; the Worker records the
   entitlement and unlocks full tracks and downloads. Stripe is the catalog:
-  products carry `website_unlock=music.full`, `release_id`, track count and
-  pricing model metadata.
+  products carry `website_unlock=music.full`, `release_id`, track count,
+  release date, UPC, label and pricing model metadata.
 - One-time Stripe setup (T2 owner approval): `node
   tools/create-seaux9-music-stripe.mjs --apply --confirm-live` from the
-  workspace root, then rebuild the Worker catalog. No secret is stored in this
+  workspace root, then rebuild the Worker catalog. When the catalog changes,
+  re-sync existing Products with `node
+  tools/sync-seaux9-music-stripe.mjs --apply --confirm-live` (updates names,
+  descriptions and metadata; creates no new Prices). No secret is stored in this
   repo; keys stay in the gitignored `.secrets/` / `.env`.
 - Fan sign-in is passwordless email magic link. On `seaux9.art` use
   `/music/account/`; support is `hello@seaux9.art`. Policy links go to the PRML
